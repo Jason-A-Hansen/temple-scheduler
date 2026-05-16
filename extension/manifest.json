@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Temple Appointment Finder",
+  "version": "1.0.0",
+  "description": "Find available temple appointments across multiple temples and dates",
+  "permissions": [
+    "storage",
+    "geolocation"
+  ],
+  "host_permissions": [
+    "https://tos.churchofjesuschrist.org/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["data/temples.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

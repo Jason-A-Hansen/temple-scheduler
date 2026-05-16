@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generate Extension Icons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .icons-grid {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .icon-container {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    canvas {
+      border: 1px solid #ddd;
+      display: block;
+      margin: 10px auto;
+      image-rendering: auto;
+    }
+    .filename {
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 5px;
+    }
+    .size {
+      color: #666;
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+    .download-btn {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    .download-btn:hover {
+      opacity: 0.9;
+    }
+    .instructions {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-top: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .instructions h3 {
+      margin-top: 0;
+      color: #333;
+    }
+    .instructions ol {
+      text-align: left;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Temple Appointment Finder - Icon Generator</h1>
+    <p>Click "Download" button below each icon to save it</p>
+  </div>
+
+  <div class="icons-grid">
+    <div class="icon-container">
+      <div class="filename">icon16.png</div>
+      <div class="size">16×16 pixels</div>
+      <canvas id="icon16" width="16" height="16"></canvas>
+      <button class="download-btn" onclick="downloadIcon('icon16', 16)">Download</button>
+    </div>
+
+    <div class="icon-container">
+      <div class="filename">icon48.png</div>
+      <div class="size">48×48 pixels</div>
+      <canvas id="icon48" width="48" height="48"></canvas>
+      <button class="download-btn" onclick="downloadIcon('icon48', 48)">Download</button>
+    </div>
+
+    <div class="icon-container">
+      <div class="filename">icon128.png</div>
+      <div class="size">128×128 pixels</div>
+      <canvas id="icon128" width="128" height="128"></canvas>
+      <button class="download-btn" onclick="downloadIcon('icon128', 128)">Download</button>
+    </div>
+  </div>
+
+  <div class="instructions">
+    <h3>Installation Instructions:</h3>
+    <ol>
+      <li>Click the "Download" button under each icon above</li>
+      <li>Save each file to the <code>extension/icons/</code> folder</li>
+      <li>Make sure they're named exactly: <code>icon16.png</code>, <code>icon48.png</code>, <code>icon128.png</code></li>
+      <li>Your extension is now ready to load in Chrome or Edge!</li>
+    </ol>
+  </div>
+
+  <script>
+    function drawIcon(canvasId, size) {
+      const canvas = document.getElementById(canvasId);
+      const ctx = canvas.getContext('2d');
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, 0, size, size);
+
+      const scale = size / 75;
+      const strokeWidth = Math.max(0.3, 2 * scale);
+
+      ctx.save();
+      ctx.scale(scale, scale);
+
+      ctx.lineCap = 'square';
+      ctx.lineJoin = 'miter';
+      ctx.lineWidth = strokeWidth;
+
+      ctx.strokeStyle = '#01B6D1';
+
+      ctx.beginPath();
+      ctx.moveTo(44.5312, 52.0156);
+      ctx.lineTo(44.5312, 26.2344);
+      ctx.lineTo(30.4688, 26.2344);
+      ctx.lineTo(30.4688, 52.0156);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(37.5, 9.82812);
+      ctx.lineTo(32.8125, 22.7188);
+      ctx.lineTo(32.8125, 26.2344);
+      ctx.lineTo(42.1875, 26.2344);
+      ctx.lineTo(42.1875, 22.7188);
+      ctx.lineTo(37.5, 9.82812);
+      ctx.closePath();
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(23.4375, 57.875);
+      ctx.lineTo(23.4375, 36.7812);
+      ctx.lineTo(21.6797, 36.7812);
+      ctx.lineTo(18.1641, 27.4062);
+      ctx.lineTo(14.6484, 36.7812);
+      ctx.lineTo(12.8906, 36.7812);
+      ctx.lineTo(12.8906, 63.7344);
+      ctx.lineTo(28.125, 63.7344);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(51.5625, 63.7344);
+      ctx.lineTo(51.5625, 36.7812);
+      ctx.lineTo(53.3203, 36.7812);
+      ctx.lineTo(56.8359, 26.2344);
+      ctx.lineTo(60.3516, 36.7812);
+      ctx.lineTo(62.1094, 36.7812);
+      ctx.lineTo(62.1094, 63.7344);
+      ctx.closePath();
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(45.3125, 41.4688);
+      ctx.lineTo(50.3902, 41.4688);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(23.4375, 41.4688);
+      ctx.lineTo(30.0785, 41.4688);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(37.5, 9.82812);
+      ctx.lineTo(37.5, 5.14062);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(32.8125, 3.96875);
+      ctx.lineTo(36.3281, 6.3125);
+      ctx.stroke();
+
+      ctx.strokeStyle = '#FAA61A';
+
+      ctx.beginPath();
+      ctx.arc(37.5, 59.0466, 9.375, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(37.5, 59.0466, 5.8594, 0, Math.PI * 0.5);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.moveTo(44.3848, 65.9316);
+      ctx.lineTo(51.5625, 73.1094);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    function downloadIcon(canvasId, size) {
+      const canvas = document.getElementById(canvasId);
+      canvas.toBlob(function(blob) {
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.download = `icon${size}.png`;
+        link.href = url;
+        link.click();
+        URL.revokeObjectURL(url);
+      });
+    }
+
+    drawIcon('icon16', 16);
+    drawIcon('icon48', 48);
+    drawIcon('icon128', 128);
+  </script>
+</body>
+</html>

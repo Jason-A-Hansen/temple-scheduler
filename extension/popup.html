@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temple Appointment Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Temple Appointment Finder</h1>
+    </header>
+
+    <main>
+      <section id="search-section" class="section">
+        <div class="form-group">
+          <label for="radius">Distance:</label>
+          <select id="radius">
+            <option value="10" selected>10 miles</option>
+            <option value="15">15 miles</option>
+            <option value="25">25 miles</option>
+            <option value="50">50 miles</option>
+            <option value="100">100 miles</option>
+            <option value="250">250 miles</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Select Dates:</label>
+          <input type="date" id="date-picker" />
+          <div id="selected-dates" class="selected-dates-container"></div>
+        </div>
+
+        <div class="form-group">
+          <label>Time of Day:</label>
+          <div class="checkbox-group-inline">
+            <label>
+              <input type="checkbox" class="time-filter" value="morning" checked />
+              Morning
+            </label>
+            <label>
+              <input type="checkbox" class="time-filter" value="afternoon" checked />
+              Afternoon
+            </label>
+            <label>
+              <input type="checkbox" class="time-filter" value="evening" checked />
+              Evening
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="patron-count">Number of Patrons:</label>
+          <input type="number" id="patron-count" min="1" max="50" value="1" />
+        </div>
+
+        <div class="form-group">
+          <label for="ordinance-type">Ordinance:</label>
+          <select id="ordinance-type">
+            <option value="PROXY_ENDOWMENT" selected>Proxy Endowment</option>
+            <option value="PROXY_BAPTISM">Proxy Baptism</option>
+            <option value="PROXY_SEALING">Proxy Sealing</option>
+            <option value="PROXY_INITIATORY">Proxy Initiatory</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender:</label>
+          <select id="gender">
+            <option value="MALE">Male</option>
+            <option value="FEMALE">Female</option>
+          </select>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="incl-spouse" checked />
+            Include spouse
+          </label>
+        </div>
+
+        <button id="search-btn" class="btn btn-primary">Search Temples</button>
+      </section>
+
+      <section id="loading-section" class="section hidden">
+        <div class="loading-spinner"></div>
+        <p>Searching for available appointments...</p>
+        <p id="progress-text">0 / 0 temples searched</p>
+      </section>
+
+      <section id="results-section" class="section hidden">
+        <div class="results-header">
+          <h2>Available Appointments</h2>
+          <button id="back-btn" class="btn btn-secondary">New Search</button>
+        </div>
+        <div id="results-container"></div>
+      </section>
+
+      <section id="error-section" class="section hidden">
+        <div class="error-message">
+          <p id="error-text"></p>
+          <button id="retry-btn" class="btn btn-secondary">Try Again</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="disclaimer">Not affiliated with The Church of Jesus Christ of Latter-day Saints</p>
+    </footer>
+  </div>
+
+  <script src="geo-service.js"></script>
+  <script src="api-service.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

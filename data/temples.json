@@ -1,0 +1,4638 @@
+[
+  {
+    "tosId": 1,
+    "name": "Laie Hawaii Temple",
+    "slug": "laie-hawaii-temple",
+    "city": "Laie",
+    "stateRegion": "Hawaii",
+    "country": "United States",
+    "status": "operating",
+    "location": "Laie, Hawaii, United States",
+    "coordinates": {
+      "lat": 21.647253,
+      "lng": -157.930672
+    }
+  },
+  {
+    "tosId": 2,
+    "name": "Johannesburg South Africa Temple",
+    "slug": "johannesburg-south-africa-temple",
+    "city": "Johannesburg",
+    "stateRegion": "Gauteng",
+    "country": "South Africa",
+    "status": "operating",
+    "location": "Johannesburg, Gauteng, South Africa",
+    "coordinates": {
+      "lat": -26.17815,
+      "lng": 28.03949
+    }
+  },
+  {
+    "tosId": 3,
+    "name": "Logan Utah Temple",
+    "slug": "logan-utah-temple",
+    "city": "Logan",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Logan, Utah, United States",
+    "coordinates": {
+      "lat": 41.7369,
+      "lng": -111.8339
+    }
+  },
+  {
+    "tosId": 4,
+    "name": "Las Vegas Nevada Temple",
+    "slug": "las-vegas-nevada-temple",
+    "city": "Las Vegas",
+    "stateRegion": "Nevada",
+    "country": "United States",
+    "status": "operating",
+    "location": "Las Vegas, Nevada, United States",
+    "coordinates": {
+      "lat": 36.174604,
+      "lng": -115.01998
+    }
+  },
+  {
+    "tosId": 5,
+    "name": "Mexico City Mexico Temple",
+    "slug": "mexico-city-mexico-temple",
+    "city": "México",
+    "stateRegion": "Distrito Federal",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "México, Distrito Federal, Mexico",
+    "coordinates": {
+      "lat": 19.465925,
+      "lng": -99.086798
+    }
+  },
+  {
+    "tosId": 6,
+    "name": "Ogden Utah Temple",
+    "slug": "ogden-utah-temple",
+    "city": "Ogden",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Ogden, Utah, United States",
+    "coordinates": {
+      "lat": 41.2272,
+      "lng": -111.9797
+    }
+  },
+  {
+    "tosId": 7,
+    "name": "Orlando Florida Temple",
+    "slug": "orlando-florida-temple",
+    "city": "Windermere",
+    "stateRegion": "Florida",
+    "country": "United States",
+    "status": "renovation",
+    "location": "Windermere, Florida, United States"
+  },
+  {
+    "tosId": 8,
+    "name": "Provo Utah Rock Canyon Temple",
+    "slug": "provo-utah-rock-canyon-temple",
+    "city": "Provo",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "renovation",
+    "location": "Provo, Utah, United States"
+  },
+  {
+    "tosId": 9,
+    "name": "Sydney Australia Temple",
+    "slug": "sydney-australia-temple",
+    "city": "Carlingford",
+    "stateRegion": "New South Wales",
+    "country": "Australia",
+    "status": "operating",
+    "location": "Carlingford, New South Wales, Australia",
+    "coordinates": {
+      "lat": -33.775619,
+      "lng": 151.05084
+    }
+  },
+  {
+    "tosId": 10,
+    "name": "St. George Utah Temple",
+    "slug": "st.-george-utah-temple",
+    "city": "St. George",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "St. George, Utah, United States",
+    "coordinates": {
+      "lat": 37.1041,
+      "lng": -113.5839
+    }
+  },
+  {
+    "tosId": 11,
+    "name": "São Paulo Brazil Temple",
+    "slug": "sao-paulo-brazil-temple",
+    "city": "São Paulo",
+    "stateRegion": "Sao Paulo",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "São Paulo, Sao Paulo, Brazil",
+    "coordinates": {
+      "lat": -23.5853,
+      "lng": -46.722378
+    }
+  },
+  {
+    "tosId": 12,
+    "name": "Nuku'alofa Tonga Temple",
+    "slug": "nuku'alofa-tonga-temple",
+    "city": "Liahona",
+    "stateRegion": "Tongatapu",
+    "country": "Tonga",
+    "status": "operating",
+    "location": "Liahona, Tongatapu, Tonga",
+    "coordinates": {
+      "lat": -21.1628,
+      "lng": -175.2724
+    }
+  },
+  {
+    "tosId": 13,
+    "name": "Nashville Tennessee Temple",
+    "slug": "nashville-tennessee-temple",
+    "city": "Franklin",
+    "stateRegion": "Tennessee",
+    "country": "United States",
+    "status": "operating",
+    "location": "Franklin, Tennessee, United States",
+    "coordinates": {
+      "lat": 35.948653,
+      "lng": -86.860343
+    }
+  },
+  {
+    "tosId": 14,
+    "name": "Papeete Tahiti Temple",
+    "slug": "papeete-tahiti-temple",
+    "city": "Papeete",
+    "stateRegion": "Tahiti",
+    "country": "French Polynesia",
+    "status": "operating",
+    "location": "Papeete, Tahiti, French Polynesia",
+    "coordinates": {
+      "lat": -17.536575,
+      "lng": -149.556181
+    }
+  },
+  {
+    "tosId": 15,
+    "name": "Tokyo Japan Temple",
+    "slug": "tokyo-japan-temple",
+    "city": "Minato-ku",
+    "stateRegion": "Tokyo",
+    "country": "Japan",
+    "status": "operating",
+    "location": "Minato-ku, Tokyo, Japan",
+    "coordinates": {
+      "lat": 35.652775,
+      "lng": 139.724588
+    }
+  },
+  {
+    "tosId": 16,
+    "name": "Vernal Utah Temple",
+    "slug": "vernal-utah-temple",
+    "city": "Vernal",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Vernal, Utah, United States",
+    "coordinates": {
+      "lat": 40.453201,
+      "lng": -109.537341
+    }
+  },
+  {
+    "tosId": 17,
+    "name": "Boston Massachusetts Temple",
+    "slug": "boston-massachusetts-temple",
+    "city": "Belmont",
+    "stateRegion": "Massachusetts",
+    "country": "United States",
+    "status": "operating",
+    "location": "Belmont, Massachusetts, United States",
+    "coordinates": {
+      "lat": 42.411916,
+      "lng": -71.187696
+    }
+  },
+  {
+    "tosId": 18,
+    "name": "Mount Timpanogos Utah Temple",
+    "slug": "mount-timpanogos-utah-temple",
+    "city": "American Fork",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "American Fork, Utah, United States",
+    "coordinates": {
+      "lat": 40.4778,
+      "lng": -111.7856
+    }
+  },
+  {
+    "tosId": 19,
+    "name": "Preston England Temple",
+    "slug": "preston-england-temple",
+    "city": "Chorley",
+    "stateRegion": "Lancashire",
+    "country": "England",
+    "status": "operating",
+    "location": "Chorley, Lancashire, England",
+    "coordinates": {
+      "lat": 53.67252,
+      "lng": -2.63079
+    }
+  },
+  {
+    "tosId": 20,
+    "name": "St. Louis Missouri Temple",
+    "slug": "st.-louis-missouri-temple",
+    "city": "St. Louis",
+    "stateRegion": "Missouri",
+    "country": "United States",
+    "status": "operating",
+    "location": "St. Louis, Missouri, United States",
+    "coordinates": {
+      "lat": 38.63965,
+      "lng": -90.4651
+    }
+  },
+  {
+    "tosId": 21,
+    "name": "Cardston Alberta Temple",
+    "slug": "cardston-alberta-temple",
+    "city": "Cardston",
+    "stateRegion": "Alberta",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Cardston, Alberta, Canada",
+    "coordinates": {
+      "lat": 49.1982109,
+      "lng": -113.309333
+    }
+  },
+  {
+    "tosId": 22,
+    "name": "Mesa Arizona Temple",
+    "slug": "mesa-arizona-temple",
+    "city": "Mesa",
+    "stateRegion": "Arizona",
+    "country": "United States",
+    "status": "operating",
+    "location": "Mesa, Arizona, United States"
+  },
+  {
+    "tosId": 23,
+    "name": "Boise Idaho Temple",
+    "slug": "boise-idaho-temple",
+    "city": "Boise",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Boise, Idaho, United States"
+  },
+  {
+    "tosId": 24,
+    "name": "Chicago Illinois Temple",
+    "slug": "chicago-illinois-temple",
+    "city": "Glenview",
+    "stateRegion": "Illinois",
+    "country": "United States",
+    "status": "operating",
+    "location": "Glenview, Illinois, United States",
+    "coordinates": {
+      "lat": 42.086762,
+      "lng": -87.859495
+    }
+  },
+  {
+    "tosId": 25,
+    "name": "Denver Colorado Temple",
+    "slug": "denver-colorado-temple",
+    "city": "Centennial",
+    "stateRegion": "Colorado",
+    "country": "United States",
+    "status": "operating",
+    "location": "Centennial, Colorado, United States",
+    "coordinates": {
+      "lat": 39.568664,
+      "lng": -104.965377
+    }
+  },
+  {
+    "tosId": 26,
+    "name": "Frankfurt Germany Temple",
+    "slug": "frankfurt-germany-temple",
+    "city": "Friedrichsdorf",
+    "stateRegion": "Hessen",
+    "country": "Germany",
+    "status": "operating",
+    "location": "Friedrichsdorf, Hessen, Germany",
+    "coordinates": {
+      "lat": 50.258281,
+      "lng": 8.6413403
+    }
+  },
+  {
+    "tosId": 27,
+    "name": "Madrid Spain Temple",
+    "slug": "madrid-spain-temple",
+    "city": "Madrid",
+    "stateRegion": "Madrid",
+    "country": "Spain",
+    "status": "operating",
+    "location": "Madrid, Madrid, Spain",
+    "coordinates": {
+      "lat": 40.400135,
+      "lng": -3.631564
+    }
+  },
+  {
+    "tosId": 28,
+    "name": "Apia Samoa Temple",
+    "slug": "apia-samoa-temple",
+    "city": "Apia",
+    "stateRegion": "Pesega",
+    "country": "Samoa",
+    "status": "operating",
+    "location": "Apia, Pesega, Samoa",
+    "coordinates": {
+      "lat": -13.838103,
+      "lng": -171.783068
+    }
+  },
+  {
+    "tosId": 29,
+    "name": "Atlanta Georgia Temple",
+    "slug": "atlanta-georgia-temple",
+    "city": "Sandy Springs",
+    "stateRegion": "Georgia",
+    "country": "United States",
+    "status": "operating",
+    "location": "Sandy Springs, Georgia, United States",
+    "coordinates": {
+      "lat": 33.931754,
+      "lng": -84.362412
+    }
+  },
+  {
+    "tosId": 30,
+    "name": "Buenos Aires Argentina Temple",
+    "slug": "buenos-aires-argentina-temple",
+    "city": "Ciudad Evita",
+    "stateRegion": "Buenos Aires",
+    "country": "Argentina",
+    "status": "operating",
+    "location": "Ciudad Evita, Buenos Aires, Argentina",
+    "coordinates": {
+      "lat": -34.729063,
+      "lng": -58.518499
+    }
+  },
+  {
+    "tosId": 31,
+    "name": "Bogotá Colombia Temple",
+    "slug": "bogota-colombia-temple",
+    "city": "Bogotá",
+    "stateRegion": "Distrito Capital",
+    "country": "Colombia",
+    "status": "operating",
+    "location": "Bogotá, Distrito Capital, Colombia",
+    "coordinates": {
+      "lat": 4.707785,
+      "lng": -74.056086
+    }
+  },
+  {
+    "tosId": 32,
+    "name": "Bountiful Utah Temple",
+    "slug": "bountiful-utah-temple",
+    "city": "Bountiful",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Bountiful, Utah, United States",
+    "coordinates": {
+      "lat": 40.8828,
+      "lng": -111.8817
+    }
+  },
+  {
+    "tosId": 33,
+    "name": "Dallas Texas Temple",
+    "slug": "dallas-texas-temple",
+    "city": "Dallas",
+    "stateRegion": "Texas",
+    "country": "United States",
+    "status": "operating",
+    "location": "Dallas, Texas, United States",
+    "coordinates": {
+      "lat": 32.914292,
+      "lng": -96.796559
+    }
+  },
+  {
+    "tosId": 35,
+    "name": "Freiberg Germany Temple",
+    "slug": "freiberg-germany-temple",
+    "city": "Freiberg",
+    "stateRegion": "Sachsen",
+    "country": "Germany",
+    "status": "operating",
+    "location": "Freiberg, Sachsen, Germany",
+    "coordinates": {
+      "lat": 50.9223,
+      "lng": 13.322556
+    }
+  },
+  {
+    "tosId": 36,
+    "name": "Guatemala City Guatemala Temple",
+    "slug": "guatemala-city-guatemala-temple",
+    "city": "Guatemala City",
+    "stateRegion": "Guatemala",
+    "country": "Guatemala",
+    "status": "operating",
+    "location": "Guatemala City, Guatemala, Guatemala",
+    "coordinates": {
+      "lat": 14.58335,
+      "lng": -90.485668
+    }
+  },
+  {
+    "tosId": 37,
+    "name": "Guayaquil Ecuador Temple",
+    "slug": "guayaquil-ecuador-temple",
+    "city": "Guayaquil",
+    "stateRegion": "Guayas",
+    "country": "Ecuador",
+    "status": "operating",
+    "location": "Guayaquil, Guayas, Ecuador",
+    "coordinates": {
+      "lat": -2.15634,
+      "lng": -79.9049
+    }
+  },
+  {
+    "tosId": 38,
+    "name": "Idaho Falls Idaho Temple",
+    "slug": "idaho-falls-idaho-temple",
+    "city": "Idaho Falls",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Idaho Falls, Idaho, United States"
+  },
+  {
+    "tosId": 39,
+    "name": "Jordan River Utah Temple",
+    "slug": "jordan-river-utah-temple",
+    "city": "South Jordan",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "South Jordan, Utah, United States",
+    "coordinates": {
+      "lat": 40.5619,
+      "lng": -111.9925
+    }
+  },
+  {
+    "tosId": 40,
+    "name": "Los Angeles California Temple",
+    "slug": "los-angeles-california-temple",
+    "city": "Los Angeles",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Los Angeles, California, United States",
+    "coordinates": {
+      "lat": 34.052801,
+      "lng": -118.433967
+    }
+  },
+  {
+    "tosId": 41,
+    "name": "London England Temple",
+    "slug": "london-england-temple",
+    "city": "Newchapel",
+    "stateRegion": "Surrey",
+    "country": "England",
+    "status": "operating",
+    "location": "Newchapel, Surrey, England",
+    "coordinates": {
+      "lat": 51.162658,
+      "lng": -0.051887
+    }
+  },
+  {
+    "tosId": 42,
+    "name": "Lima Peru Temple",
+    "slug": "lima-peru-temple",
+    "city": "La Molina",
+    "stateRegion": "Lima",
+    "country": "Peru",
+    "status": "operating",
+    "location": "La Molina, Lima, Peru"
+  },
+  {
+    "tosId": 43,
+    "name": "Manti Utah Temple",
+    "slug": "manti-utah-temple",
+    "city": "Manti",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Manti, Utah, United States",
+    "coordinates": {
+      "lat": 39.273029,
+      "lng": -111.633818
+    }
+  },
+  {
+    "tosId": 44,
+    "name": "Nauvoo Illinois Temple",
+    "slug": "nauvoo-illinois-temple",
+    "city": "Nauvoo",
+    "stateRegion": "Illinois",
+    "country": "United States",
+    "status": "operating",
+    "location": "Nauvoo, Illinois, United States",
+    "coordinates": {
+      "lat": 40.550422029,
+      "lng": -91.38441272
+    }
+  },
+  {
+    "tosId": 45,
+    "name": "Hamilton New Zealand Temple",
+    "slug": "hamilton-new-zealand-temple",
+    "city": "Hamilton",
+    "stateRegion": "Auckland",
+    "country": "New Zealand",
+    "status": "operating",
+    "location": "Hamilton, Auckland, New Zealand",
+    "coordinates": {
+      "lat": -37.8263302,
+      "lng": 175.2249002
+    }
+  },
+  {
+    "tosId": 46,
+    "name": "Oakland California Temple",
+    "slug": "oakland-california-temple",
+    "city": "Oakland",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Oakland, California, United States",
+    "coordinates": {
+      "lat": 37.80779882,
+      "lng": -122.199211343
+    }
+  },
+  {
+    "tosId": 48,
+    "name": "Seattle Washington Temple",
+    "slug": "seattle-washington-temple",
+    "city": "Bellevue",
+    "stateRegion": "Washington",
+    "country": "United States",
+    "status": "operating",
+    "location": "Bellevue, Washington, United States",
+    "coordinates": {
+      "lat": 47.5841,
+      "lng": -122.141375
+    }
+  },
+  {
+    "tosId": 49,
+    "name": "Salt Lake Temple",
+    "slug": "salt-lake-temple",
+    "city": "Salt Lake City",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "renovation",
+    "location": "Salt Lake City, Utah, United States",
+    "coordinates": {
+      "lat": 40.7704,
+      "lng": -111.8922
+    }
+  },
+  {
+    "tosId": 50,
+    "name": "Santiago Chile Temple",
+    "slug": "santiago-chile-temple",
+    "city": "Providencia",
+    "stateRegion": "Santiago",
+    "country": "Chile",
+    "status": "operating",
+    "location": "Providencia, Santiago, Chile",
+    "coordinates": {
+      "lat": -33.436283,
+      "lng": -70.609489
+    }
+  },
+  {
+    "tosId": 51,
+    "name": "Seoul Korea Temple",
+    "slug": "seoul-korea-temple",
+    "city": "Seoul",
+    "stateRegion": "Seoul-teukbyeolsi",
+    "country": "South Korea",
+    "status": "operating",
+    "location": "Seoul, Seoul-teukbyeolsi, South Korea",
+    "coordinates": {
+      "lat": 37.558914,
+      "lng": 126.931269
+    }
+  },
+  {
+    "tosId": 52,
+    "name": "Bern Switzerland Temple",
+    "slug": "bern-switzerland-temple",
+    "city": "Zollikofen",
+    "stateRegion": "Bern",
+    "country": "Switzerland",
+    "status": "operating",
+    "location": "Zollikofen, Bern, Switzerland",
+    "coordinates": {
+      "lat": 47.002196,
+      "lng": 7.458252
+    }
+  },
+  {
+    "tosId": 53,
+    "name": "Taipei Taiwan Temple",
+    "slug": "taipei-taiwan-temple",
+    "city": "Taipei",
+    "stateRegion": "Taipei",
+    "country": "Taiwan",
+    "status": "operating",
+    "location": "Taipei, Taipei, Taiwan",
+    "coordinates": {
+      "lat": 25.0313604,
+      "lng": 121.527847
+    }
+  },
+  {
+    "tosId": 54,
+    "name": "Washington D.C. Temple",
+    "slug": "washington-d.c.-temple",
+    "city": "Kensington",
+    "stateRegion": "Maryland",
+    "country": "United States",
+    "status": "operating",
+    "location": "Kensington, Maryland, United States",
+    "coordinates": {
+      "lat": 39.014278,
+      "lng": -77.065632
+    }
+  },
+  {
+    "tosId": 55,
+    "name": "Hong Kong China Temple",
+    "slug": "hong-kong-china-temple",
+    "city": "Kowloon Tong",
+    "stateRegion": "Kowloon City",
+    "country": "Hong Kong",
+    "status": "operating",
+    "location": "Kowloon Tong, Kowloon City, Hong Kong",
+    "coordinates": {
+      "lat": 22.340455,
+      "lng": 114.177335
+    }
+  },
+  {
+    "tosId": 56,
+    "name": "Cochabamba Bolivia Temple",
+    "slug": "cochabamba-bolivia-temple",
+    "city": "Alto Queru Queru",
+    "stateRegion": "Cochabamba",
+    "country": "Bolivia",
+    "status": "operating",
+    "location": "Alto Queru Queru, Cochabamba, Bolivia",
+    "coordinates": {
+      "lat": -17.363698,
+      "lng": -66.147708
+    }
+  },
+  {
+    "tosId": 57,
+    "name": "Recife Brazil Temple",
+    "slug": "recife-brazil-temple",
+    "city": "Recife",
+    "stateRegion": "Pernambuco",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Recife, Pernambuco, Brazil",
+    "coordinates": {
+      "lat": -8.036393,
+      "lng": -34.911108
+    }
+  },
+  {
+    "tosId": 58,
+    "name": "Billings Montana Temple",
+    "slug": "billings-montana-temple",
+    "city": "Billings",
+    "stateRegion": "Montana",
+    "country": "United States",
+    "status": "operating",
+    "location": "Billings, Montana, United States",
+    "coordinates": {
+      "lat": 45.800548,
+      "lng": -108.639228
+    }
+  },
+  {
+    "tosId": 59,
+    "name": "Manila Philippines Temple",
+    "slug": "manila-philippines-temple",
+    "city": "Quezon City",
+    "stateRegion": "Metro Manila",
+    "country": "Philippines",
+    "status": "operating",
+    "location": "Quezon City, Metro Manila, Philippines"
+  },
+  {
+    "tosId": 60,
+    "name": "Monterrey Mexico Temple",
+    "slug": "monterrey-mexico-temple",
+    "city": "Monterrey",
+    "stateRegion": "Nuevo Leon",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Monterrey, Nuevo Leon, Mexico",
+    "coordinates": {
+      "lat": 25.589369,
+      "lng": -100.259975
+    }
+  },
+  {
+    "tosId": 63,
+    "name": "Portland Oregon Temple",
+    "slug": "portland-oregon-temple",
+    "city": "Lake Oswego",
+    "stateRegion": "Oregon",
+    "country": "United States",
+    "status": "operating",
+    "location": "Lake Oswego, Oregon, United States",
+    "coordinates": {
+      "lat": 45.425374,
+      "lng": -122.742267
+    }
+  },
+  {
+    "tosId": 64,
+    "name": "San Diego California Temple",
+    "slug": "san-diego-california-temple",
+    "city": "San Diego",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "opening soon",
+    "location": "San Diego, California, United States"
+  },
+  {
+    "tosId": 65,
+    "name": "Santo Domingo Dominican Republic Temple",
+    "slug": "santo-domingo-dominican-republic-temple",
+    "city": "Santo Domingo",
+    "stateRegion": "Distrito Nacional",
+    "country": "Dominican Republic",
+    "status": "operating",
+    "location": "Santo Domingo, Distrito Nacional, Dominican Republic",
+    "coordinates": {
+      "lat": 18.466622,
+      "lng": -69.916827
+    }
+  },
+  {
+    "tosId": 66,
+    "name": "Stockholm Sweden Temple",
+    "slug": "stockholm-sweden-temple",
+    "city": "Vasterhaninge",
+    "stateRegion": "",
+    "country": "Sweden",
+    "status": "renovation",
+    "location": "Vasterhaninge, Sweden"
+  },
+  {
+    "tosId": 67,
+    "name": "Toronto Ontario Temple",
+    "slug": "toronto-ontario-temple",
+    "city": "Brampton",
+    "stateRegion": "Ontario",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Brampton, Ontario, Canada",
+    "coordinates": {
+      "lat": 43.744392,
+      "lng": -79.745571
+    }
+  },
+  {
+    "tosId": 68,
+    "name": "Caracas Venezuela Temple",
+    "slug": "caracas-venezuela-temple",
+    "city": "Caracas",
+    "stateRegion": "Dependencias Federales",
+    "country": "Venezuela",
+    "status": "operating",
+    "location": "Caracas, Dependencias Federales, Venezuela",
+    "coordinates": {
+      "lat": 10.470839,
+      "lng": -66.837261
+    }
+  },
+  {
+    "tosId": 36462,
+    "name": "Monticello Utah Temple",
+    "slug": "monticello-utah-temple",
+    "city": "Monticello",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Monticello, Utah, United States",
+    "coordinates": {
+      "lat": 37.877865,
+      "lng": -109.347074
+    }
+  },
+  {
+    "tosId": 36549,
+    "name": "Accra Ghana Temple",
+    "slug": "accra-ghana-temple",
+    "city": "Accra",
+    "stateRegion": "Greater Accra",
+    "country": "Ghana",
+    "status": "operating",
+    "location": "Accra, Greater Accra, Ghana",
+    "coordinates": {
+      "lat": 5.56751115,
+      "lng": -0.1935923
+    }
+  },
+  {
+    "tosId": 36550,
+    "name": "Albuquerque New Mexico Temple",
+    "slug": "albuquerque-new-mexico-temple",
+    "city": "Albuquerque",
+    "stateRegion": "New Mexico",
+    "country": "United States",
+    "status": "operating",
+    "location": "Albuquerque, New Mexico, United States",
+    "coordinates": {
+      "lat": 35.167667,
+      "lng": -106.525133
+    }
+  },
+  {
+    "tosId": 36551,
+    "name": "Anchorage Alaska Temple",
+    "slug": "anchorage-alaska-temple",
+    "city": "Anchorage",
+    "stateRegion": "Alaska",
+    "country": "United States",
+    "status": "operating",
+    "location": "Anchorage, Alaska, United States",
+    "coordinates": {
+      "lat": 61.101639148,
+      "lng": -149.840394258
+    }
+  },
+  {
+    "tosId": 36552,
+    "name": "Bismarck North Dakota Temple",
+    "slug": "bismarck-north-dakota-temple",
+    "city": "Bismarck",
+    "stateRegion": "North Dakota",
+    "country": "United States",
+    "status": "operating",
+    "location": "Bismarck, North Dakota, United States",
+    "coordinates": {
+      "lat": 46.83888787,
+      "lng": -100.8140512
+    }
+  },
+  {
+    "tosId": 36553,
+    "name": "Brisbane Australia Temple",
+    "slug": "brisbane-australia-temple",
+    "city": "Kangaroo Point",
+    "stateRegion": "Queensland",
+    "country": "Australia",
+    "status": "operating",
+    "location": "Kangaroo Point, Queensland, Australia",
+    "coordinates": {
+      "lat": -27.480858,
+      "lng": 153.033839
+    }
+  },
+  {
+    "tosId": 36554,
+    "name": "Campinas Brazil Temple",
+    "slug": "campinas-brazil-temple",
+    "city": "Campinas",
+    "stateRegion": "Sao Paulo",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Campinas, Sao Paulo, Brazil",
+    "coordinates": {
+      "lat": -22.896542,
+      "lng": -47.001133
+    }
+  },
+  {
+    "tosId": 36555,
+    "name": "Ciudad Juárez Mexico Temple",
+    "slug": "ciudad-juarez-mexico-temple",
+    "city": "Ciudad Juárez",
+    "stateRegion": "Chihuahua",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Ciudad Juárez, Chihuahua, Mexico",
+    "coordinates": {
+      "lat": 31.736193,
+      "lng": -106.46321
+    }
+  },
+  {
+    "tosId": 36556,
+    "name": "Colonia Juárez Chihuahua Mexico Temple",
+    "slug": "colonia-juarez-chihuahua-mexico-temple",
+    "city": "Colonia Juárez",
+    "stateRegion": "Chihuahua",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Colonia Juárez, Chihuahua, Mexico",
+    "coordinates": {
+      "lat": 30.305216,
+      "lng": -108.082083
+    }
+  },
+  {
+    "tosId": 36557,
+    "name": "Columbus Ohio Temple",
+    "slug": "columbus-ohio-temple",
+    "city": "Columbus",
+    "stateRegion": "Ohio",
+    "country": "United States",
+    "status": "operating",
+    "location": "Columbus, Ohio, United States",
+    "coordinates": {
+      "lat": 39.994088,
+      "lng": -83.113266
+    }
+  },
+  {
+    "tosId": 36558,
+    "name": "Edmonton Alberta Temple",
+    "slug": "edmonton-alberta-temple",
+    "city": "Edmonton",
+    "stateRegion": "Alberta",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Edmonton, Alberta, Canada",
+    "coordinates": {
+      "lat": 53.489682,
+      "lng": -113.5703
+    }
+  },
+  {
+    "tosId": 36559,
+    "name": "Fukuoka Japan Temple",
+    "slug": "fukuoka-japan-temple",
+    "city": "Fukuoka-shi",
+    "stateRegion": "Fukuoka",
+    "country": "Japan",
+    "status": "operating",
+    "location": "Fukuoka-shi, Fukuoka, Japan",
+    "coordinates": {
+      "lat": 33.57258,
+      "lng": 130.391741
+    }
+  },
+  {
+    "tosId": 36560,
+    "name": "Halifax Nova Scotia Temple",
+    "slug": "halifax-nova-scotia-temple",
+    "city": "Dartmouth",
+    "stateRegion": "Nova Scotia",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Dartmouth, Nova Scotia, Canada",
+    "coordinates": {
+      "lat": 44.670005,
+      "lng": -63.489002
+    }
+  },
+  {
+    "tosId": 36561,
+    "name": "Hermosillo Sonora Mexico Temple",
+    "slug": "hermosillo-sonora-mexico-temple",
+    "city": "Hermosillo",
+    "stateRegion": "Sonora",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Hermosillo, Sonora, Mexico",
+    "coordinates": {
+      "lat": 29.10252047,
+      "lng": -110.9469647
+    }
+  },
+  {
+    "tosId": 36562,
+    "name": "Houston Texas Temple",
+    "slug": "houston-texas-temple",
+    "city": "Spring",
+    "stateRegion": "Texas",
+    "country": "United States",
+    "status": "operating",
+    "location": "Spring, Texas, United States",
+    "coordinates": {
+      "lat": 29.99977,
+      "lng": -95.53303
+    }
+  },
+  {
+    "tosId": 36563,
+    "name": "Kyiv Ukraine Temple",
+    "slug": "kyiv-ukraine-temple",
+    "city": "Kyevo-Sviatoshyns’ky Rayon",
+    "stateRegion": "Kyiv",
+    "country": "Ukraine",
+    "status": "operating",
+    "location": "Kyevo-Sviatoshyns’ky Rayon, Kyiv, Ukraine",
+    "coordinates": {
+      "lat": 50.404599,
+      "lng": 30.395458
+    }
+  },
+  {
+    "tosId": 36564,
+    "name": "Kona Hawaii Temple",
+    "slug": "kona-hawaii-temple",
+    "city": "Kailua-Kona",
+    "stateRegion": "Hawaii",
+    "country": "United States",
+    "status": "renovation",
+    "location": "Kailua-Kona, Hawaii, United States"
+  },
+  {
+    "tosId": 36565,
+    "name": "Montreal Quebec Temple",
+    "slug": "montreal-quebec-temple",
+    "city": "Longueuil",
+    "stateRegion": "Quebec",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Longueuil, Quebec, Canada",
+    "coordinates": {
+      "lat": 45.563289,
+      "lng": -73.490573
+    }
+  },
+  {
+    "tosId": 36566,
+    "name": "Porto Alegre Brazil Temple",
+    "slug": "porto-alegre-brazil-temple",
+    "city": "Porto Alegre",
+    "stateRegion": "Rio Grande do Sul",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Porto Alegre, Rio Grande do Sul, Brazil",
+    "coordinates": {
+      "lat": -30.034048,
+      "lng": -51.157762
+    }
+  },
+  {
+    "tosId": 36567,
+    "name": "Regina Saskatchewan Temple",
+    "slug": "regina-saskatchewan-temple",
+    "city": "Regina",
+    "stateRegion": "Saskatchewan",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Regina, Saskatchewan, Canada",
+    "coordinates": {
+      "lat": 50.420874273,
+      "lng": -104.541702441
+    }
+  },
+  {
+    "tosId": 36568,
+    "name": "St. Paul Minnesota Temple",
+    "slug": "st.-paul-minnesota-temple",
+    "city": "Oakdale",
+    "stateRegion": "Minnesota",
+    "country": "United States",
+    "status": "operating",
+    "location": "Oakdale, Minnesota, United States",
+    "coordinates": {
+      "lat": 44.980249,
+      "lng": -92.965377
+    }
+  },
+  {
+    "tosId": 36569,
+    "name": "Suva Fiji Temple",
+    "slug": "suva-fiji-temple",
+    "city": "Samabula",
+    "stateRegion": "Suva",
+    "country": "Fiji",
+    "status": "operating",
+    "location": "Samabula, Suva, Fiji",
+    "coordinates": {
+      "lat": -18.119695,
+      "lng": 178.438549
+    }
+  },
+  {
+    "tosId": 36570,
+    "name": "Tampico Mexico Temple",
+    "slug": "tampico-mexico-temple",
+    "city": "Ciudad Madero",
+    "stateRegion": "Tamaulipas",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Ciudad Madero, Tamaulipas, Mexico",
+    "coordinates": {
+      "lat": 22.254156,
+      "lng": -97.855935
+    }
+  },
+  {
+    "tosId": 36582,
+    "name": "Spokane Washington Temple",
+    "slug": "spokane-washington-temple",
+    "city": "Spokane",
+    "stateRegion": "Washington",
+    "country": "United States",
+    "status": "operating",
+    "location": "Spokane, Washington, United States",
+    "coordinates": {
+      "lat": 47.620235,
+      "lng": -117.220725
+    }
+  },
+  {
+    "tosId": 36583,
+    "name": "Detroit Michigan Temple",
+    "slug": "detroit-michigan-temple",
+    "city": "Bloomfield Hills",
+    "stateRegion": "Michigan",
+    "country": "United States",
+    "status": "operating",
+    "location": "Bloomfield Hills, Michigan, United States",
+    "coordinates": {
+      "lat": 42.566275,
+      "lng": -83.229994
+    }
+  },
+  {
+    "tosId": 36603,
+    "name": "Raleigh North Carolina Temple",
+    "slug": "raleigh-north-carolina-temple",
+    "city": "Apex",
+    "stateRegion": "North Carolina",
+    "country": "United States",
+    "status": "operating",
+    "location": "Apex, North Carolina, United States",
+    "coordinates": {
+      "lat": 35.73210747,
+      "lng": -78.86153271
+    }
+  },
+  {
+    "tosId": 36916,
+    "name": "Mérida Mexico Temple",
+    "slug": "merida-mexico-temple",
+    "city": "Mérida",
+    "stateRegion": "Yucatan",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Mérida, Yucatan, Mexico",
+    "coordinates": {
+      "lat": 20.965781,
+      "lng": -89.63106
+    }
+  },
+  {
+    "tosId": 36984,
+    "name": "Baton Rouge Louisiana Temple",
+    "slug": "baton-rouge-louisiana-temple",
+    "city": "Baton Rouge",
+    "stateRegion": "Louisiana",
+    "country": "United States",
+    "status": "operating",
+    "location": "Baton Rouge, Louisiana, United States",
+    "coordinates": {
+      "lat": 30.362703,
+      "lng": -91.108415
+    }
+  },
+  {
+    "tosId": 36985,
+    "name": "Birmingham Alabama Temple",
+    "slug": "birmingham-alabama-temple",
+    "city": "Gardendale",
+    "stateRegion": "Alabama",
+    "country": "United States",
+    "status": "operating",
+    "location": "Gardendale, Alabama, United States",
+    "coordinates": {
+      "lat": 33.674432351,
+      "lng": -86.821206843
+    }
+  },
+  {
+    "tosId": 36986,
+    "name": "Melbourne Australia Temple",
+    "slug": "melbourne-australia-temple",
+    "city": "Wantirna South",
+    "stateRegion": "Victoria",
+    "country": "Australia",
+    "status": "operating",
+    "location": "Wantirna South, Victoria, Australia",
+    "coordinates": {
+      "lat": -37.868774,
+      "lng": 145.2128
+    }
+  },
+  {
+    "tosId": 36987,
+    "name": "Columbia South Carolina Temple",
+    "slug": "columbia-south-carolina-temple",
+    "city": "Hopkins",
+    "stateRegion": "South Carolina",
+    "country": "United States",
+    "status": "operating",
+    "location": "Hopkins, South Carolina, United States",
+    "coordinates": {
+      "lat": 33.9598,
+      "lng": -80.8938
+    }
+  },
+  {
+    "tosId": 36988,
+    "name": "Memphis Tennessee Temple",
+    "slug": "memphis-tennessee-temple",
+    "city": "Bartlett",
+    "stateRegion": "Tennessee",
+    "country": "United States",
+    "status": "operating",
+    "location": "Bartlett, Tennessee, United States",
+    "coordinates": {
+      "lat": 35.24075,
+      "lng": -89.83915
+    }
+  },
+  {
+    "tosId": 36989,
+    "name": "Montevideo Uruguay Temple",
+    "slug": "montevideo-uruguay-temple",
+    "city": "Carrasco",
+    "stateRegion": "Montevideo",
+    "country": "Uruguay",
+    "status": "operating",
+    "location": "Carrasco, Montevideo, Uruguay",
+    "coordinates": {
+      "lat": -34.88853,
+      "lng": -56.07426
+    }
+  },
+  {
+    "tosId": 36991,
+    "name": "Villahermosa Mexico Temple",
+    "slug": "villahermosa-mexico-temple",
+    "city": "Villahermosa",
+    "stateRegion": "Tabasco",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Villahermosa, Tabasco, Mexico",
+    "coordinates": {
+      "lat": 17.981354,
+      "lng": -92.937357
+    }
+  },
+  {
+    "tosId": 37354,
+    "name": "Fresno California Temple",
+    "slug": "fresno-california-temple",
+    "city": "Fresno",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Fresno, California, United States",
+    "coordinates": {
+      "lat": 36.828194,
+      "lng": -119.852831
+    }
+  },
+  {
+    "tosId": 37774,
+    "name": "Palmyra New York Temple",
+    "slug": "palmyra-new-york-temple",
+    "city": "Palmyra",
+    "stateRegion": "New York",
+    "country": "United States",
+    "status": "operating",
+    "location": "Palmyra, New York, United States",
+    "coordinates": {
+      "lat": 43.03887,
+      "lng": -77.237044
+    }
+  },
+  {
+    "tosId": 37835,
+    "name": "Oaxaca Mexico Temple",
+    "slug": "oaxaca-mexico-temple",
+    "city": "Oaxaca",
+    "stateRegion": "Oaxaca",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Oaxaca, Oaxaca, Mexico",
+    "coordinates": {
+      "lat": 17.041552,
+      "lng": -96.713499
+    }
+  },
+  {
+    "tosId": 37916,
+    "name": "Tuxtla Gutiérrez Mexico Temple",
+    "slug": "tuxtla-gutierrez-mexico-temple",
+    "city": "Tuxtla Gutiérrez",
+    "stateRegion": "Chiapas",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Tuxtla Gutiérrez, Chiapas, Mexico",
+    "coordinates": {
+      "lat": 16.764178,
+      "lng": -93.159163
+    }
+  },
+  {
+    "tosId": 38298,
+    "name": "Adelaide Australia Temple",
+    "slug": "adelaide-australia-temple",
+    "city": "Marden",
+    "stateRegion": "South Australia",
+    "country": "Australia",
+    "status": "operating",
+    "location": "Marden, South Australia, Australia",
+    "coordinates": {
+      "lat": -34.892434998,
+      "lng": 138.635077418
+    }
+  },
+  {
+    "tosId": 38376,
+    "name": "Louisville Kentucky Temple",
+    "slug": "louisville-kentucky-temple",
+    "city": "Crestwood",
+    "stateRegion": "Kentucky",
+    "country": "United States",
+    "status": "operating",
+    "location": "Crestwood, Kentucky, United States",
+    "coordinates": {
+      "lat": 38.32112,
+      "lng": -85.488835
+    }
+  },
+  {
+    "tosId": 38377,
+    "name": "Medford Oregon Temple",
+    "slug": "medford-oregon-temple",
+    "city": "Central Point",
+    "stateRegion": "Oregon",
+    "country": "United States",
+    "status": "operating",
+    "location": "Central Point, Oregon, United States",
+    "coordinates": {
+      "lat": 42.373324,
+      "lng": -122.932703
+    }
+  },
+  {
+    "tosId": 38378,
+    "name": "Oklahoma City Oklahoma Temple",
+    "slug": "oklahoma-city-oklahoma-temple",
+    "city": "Yukon",
+    "stateRegion": "Oklahoma",
+    "country": "United States",
+    "status": "operating",
+    "location": "Yukon, Oklahoma, United States",
+    "coordinates": {
+      "lat": 35.591853,
+      "lng": -97.726641
+    }
+  },
+  {
+    "tosId": 38397,
+    "name": "Copenhagen Denmark Temple",
+    "slug": "copenhagen-denmark-temple",
+    "city": "Frederiksberg",
+    "stateRegion": "Hovedstaden",
+    "country": "Denmark",
+    "status": "operating",
+    "location": "Frederiksberg, Hovedstaden, Denmark",
+    "coordinates": {
+      "lat": 55.692755,
+      "lng": 12.533985
+    }
+  },
+  {
+    "tosId": 38398,
+    "name": "San José Costa Rica Temple",
+    "slug": "san-jose-costa-rica-temple",
+    "city": "Belén",
+    "stateRegion": "Heredia",
+    "country": "Costa Rica",
+    "status": "operating",
+    "location": "Belén, Heredia, Costa Rica",
+    "coordinates": {
+      "lat": 9.98643,
+      "lng": -84.184835
+    }
+  },
+  {
+    "tosId": 38680,
+    "name": "Veracruz Mexico Temple",
+    "slug": "veracruz-mexico-temple",
+    "city": "Boca del Rio",
+    "stateRegion": "Veracruz",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Boca del Rio, Veracruz, Mexico",
+    "coordinates": {
+      "lat": 19.134308,
+      "lng": -96.106218
+    }
+  },
+  {
+    "tosId": 38681,
+    "name": "Reno Nevada Temple",
+    "slug": "reno-nevada-temple",
+    "city": "Reno",
+    "stateRegion": "Nevada",
+    "country": "United States",
+    "status": "operating",
+    "location": "Reno, Nevada, United States",
+    "coordinates": {
+      "lat": 39.534734,
+      "lng": -119.898898
+    }
+  },
+  {
+    "tosId": 38682,
+    "name": "Guadalajara Mexico Temple",
+    "slug": "guadalajara-mexico-temple",
+    "city": "Zapopan",
+    "stateRegion": "Jalisco",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Zapopan, Jalisco, Mexico",
+    "coordinates": {
+      "lat": 20.661587012,
+      "lng": -103.423001
+    }
+  },
+  {
+    "tosId": 40202,
+    "name": "Winter Quarters Nebraska Temple",
+    "slug": "winter-quarters-nebraska-temple",
+    "city": "Omaha",
+    "stateRegion": "Nebraska",
+    "country": "United States",
+    "status": "operating",
+    "location": "Omaha, Nebraska, United States",
+    "coordinates": {
+      "lat": 41.334035,
+      "lng": -95.966169
+    }
+  },
+  {
+    "tosId": 40203,
+    "name": "Perth Australia Temple",
+    "slug": "perth-australia-temple",
+    "city": "Yokine",
+    "stateRegion": "Western Australia",
+    "country": "Australia",
+    "status": "operating",
+    "location": "Yokine, Western Australia, Australia",
+    "coordinates": {
+      "lat": -31.9069,
+      "lng": 115.8699
+    }
+  },
+  {
+    "tosId": 40705,
+    "name": "The Hague Netherlands Temple",
+    "slug": "the-hague-netherlands-temple",
+    "city": "Zoetermeer",
+    "stateRegion": "Zuid-Holland",
+    "country": "Netherlands",
+    "status": "operating",
+    "location": "Zoetermeer, Zuid-Holland, Netherlands",
+    "coordinates": {
+      "lat": 52.05447,
+      "lng": 4.50297
+    }
+  },
+  {
+    "tosId": 43202,
+    "name": "Aba Nigeria Temple",
+    "slug": "aba-nigeria-temple",
+    "city": "Aba",
+    "stateRegion": "Abia",
+    "country": "Nigeria",
+    "status": "operating",
+    "location": "Aba, Abia, Nigeria",
+    "coordinates": {
+      "lat": 5.147766373,
+      "lng": 7.356678123
+    }
+  },
+  {
+    "tosId": 43203,
+    "name": "Helsinki Finland Temple",
+    "slug": "helsinki-finland-temple",
+    "city": "Espoo",
+    "stateRegion": "Uusimaa",
+    "country": "Finland",
+    "status": "operating",
+    "location": "Espoo, Uusimaa, Finland",
+    "coordinates": {
+      "lat": 60.225207,
+      "lng": 24.781587
+    }
+  },
+  {
+    "tosId": 43204,
+    "name": "Asunción Paraguay Temple",
+    "slug": "asuncion-paraguay-temple",
+    "city": "Asunción",
+    "stateRegion": "Alto Paraguay",
+    "country": "Paraguay",
+    "status": "operating",
+    "location": "Asunción, Alto Paraguay, Paraguay",
+    "coordinates": {
+      "lat": -25.28788249,
+      "lng": -57.602785025
+    }
+  },
+  {
+    "tosId": 43205,
+    "name": "Lubbock Texas Temple",
+    "slug": "lubbock-texas-temple",
+    "city": "Lubbock",
+    "stateRegion": "Texas",
+    "country": "United States",
+    "status": "operating",
+    "location": "Lubbock, Texas, United States",
+    "coordinates": {
+      "lat": 33.529092,
+      "lng": -101.941381
+    }
+  },
+  {
+    "tosId": 43206,
+    "name": "Snowflake Arizona Temple",
+    "slug": "snowflake-arizona-temple",
+    "city": "Snowflake",
+    "stateRegion": "Arizona",
+    "country": "United States",
+    "status": "operating",
+    "location": "Snowflake, Arizona, United States",
+    "coordinates": {
+      "lat": 34.502513,
+      "lng": -110.111604
+    }
+  },
+  {
+    "tosId": 43207,
+    "name": "Columbia River Washington Temple",
+    "slug": "columbia-river-washington-temple",
+    "city": "Richland",
+    "stateRegion": "Washington",
+    "country": "United States",
+    "status": "operating",
+    "location": "Richland, Washington, United States",
+    "coordinates": {
+      "lat": 46.226796,
+      "lng": -119.274881
+    }
+  },
+  {
+    "tosId": 45901,
+    "name": "Sacramento California Temple",
+    "slug": "sacramento-california-temple",
+    "city": "Rancho Cordova",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Rancho Cordova, California, United States",
+    "coordinates": {
+      "lat": 38.635288,
+      "lng": -121.1940308
+    }
+  },
+  {
+    "tosId": 45902,
+    "name": "Redlands California Temple",
+    "slug": "redlands-california-temple",
+    "city": "Redlands",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Redlands, California, United States",
+    "coordinates": {
+      "lat": 34.04901377,
+      "lng": -117.1405693
+    }
+  },
+  {
+    "tosId": 45903,
+    "name": "Newport Beach California Temple",
+    "slug": "newport-beach-california-temple",
+    "city": "Newport Beach",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Newport Beach, California, United States",
+    "coordinates": {
+      "lat": 33.6293716,
+      "lng": -117.8487893
+    }
+  },
+  {
+    "tosId": 46179,
+    "name": "San Antonio Texas Temple",
+    "slug": "san-antonio-texas-temple",
+    "city": "San Antonio",
+    "stateRegion": "Texas",
+    "country": "United States",
+    "status": "operating",
+    "location": "San Antonio, Texas, United States",
+    "coordinates": {
+      "lat": 29.641539,
+      "lng": -98.4888105
+    }
+  },
+  {
+    "tosId": 69206,
+    "name": "Curitiba Brazil Temple",
+    "slug": "curitiba-brazil-temple",
+    "city": "Curitiba",
+    "stateRegion": "Parana",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Curitiba, Parana, Brazil",
+    "coordinates": {
+      "lat": -25.4413203,
+      "lng": -49.342089
+    }
+  },
+  {
+    "tosId": 69207,
+    "name": "Panama City Panama Temple",
+    "slug": "panama-city-panama-temple",
+    "city": "Corozal",
+    "stateRegion": "Ancon",
+    "country": "Panama",
+    "status": "operating",
+    "location": "Corozal, Ancon, Panamá, Panama",
+    "coordinates": {
+      "lat": 8.991474052,
+      "lng": -79.570465949
+    }
+  },
+  {
+    "tosId": 69208,
+    "name": "Manhattan New York Temple",
+    "slug": "manhattan-new-york-temple",
+    "city": "New York",
+    "stateRegion": "New York",
+    "country": "United States",
+    "status": "renovation",
+    "location": "New York, New York, United States"
+  },
+  {
+    "tosId": 72126,
+    "name": "Rexburg Idaho Temple",
+    "slug": "rexburg-idaho-temple",
+    "city": "Rexburg",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Rexburg, Idaho, United States"
+  },
+  {
+    "tosId": 75530,
+    "name": "Draper Utah Temple",
+    "slug": "draper-utah-temple",
+    "city": "Draper",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Draper, Utah, United States",
+    "coordinates": {
+      "lat": 40.4969,
+      "lng": -111.8847
+    }
+  },
+  {
+    "tosId": 75531,
+    "name": "Twin Falls Idaho Temple",
+    "slug": "twin-falls-idaho-temple",
+    "city": "Twin Falls",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Twin Falls, Idaho, United States",
+    "coordinates": {
+      "lat": 42.586916,
+      "lng": -114.44161
+    }
+  },
+  {
+    "tosId": 77199,
+    "name": "Cebu City Philippines Temple",
+    "slug": "cebu-city-philippines-temple",
+    "city": "Cebu City",
+    "stateRegion": "Cebu",
+    "country": "Philippines",
+    "status": "operating",
+    "location": "Cebu City, Cebu, Philippines",
+    "coordinates": {
+      "lat": 10.327463,
+      "lng": 123.898216
+    }
+  },
+  {
+    "tosId": 77200,
+    "name": "Oquirrh Mountain Utah Temple",
+    "slug": "oquirrh-mountain-utah-temple",
+    "city": "South Jordan",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "South Jordan, Utah, United States",
+    "coordinates": {
+      "lat": 40.5236,
+      "lng": -112.0011
+    }
+  },
+  {
+    "tosId": 77556,
+    "name": "Tegucigalpa Honduras Temple",
+    "slug": "tegucigalpa-honduras-temple",
+    "city": "Comayagüela",
+    "stateRegion": "Francisco Morazán",
+    "country": "Honduras",
+    "status": "operating",
+    "location": "Comayagüela, Francisco Morazán, Honduras",
+    "coordinates": {
+      "lat": 14.052098,
+      "lng": -87.23805
+    }
+  },
+  {
+    "tosId": 78698,
+    "name": "Quetzaltenango Guatemala Temple",
+    "slug": "quetzaltenango-guatemala-temple",
+    "city": "Quetzaltenango",
+    "stateRegion": "Quezaltenango",
+    "country": "Guatemala",
+    "status": "operating",
+    "location": "Quetzaltenango, Quezaltenango, Guatemala",
+    "coordinates": {
+      "lat": 14.846472,
+      "lng": -91.542525
+    }
+  },
+  {
+    "tosId": 79543,
+    "name": "Manaus Brazil Temple",
+    "slug": "manaus-brazil-temple",
+    "city": "Manaus",
+    "stateRegion": "Amazonas",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Manaus, Amazonas, Brazil",
+    "coordinates": {
+      "lat": -3.073987476,
+      "lng": -60.089290813
+    }
+  },
+  {
+    "tosId": 4004669,
+    "name": "San Salvador El Salvador Temple",
+    "slug": "san-salvador-el-salvador-temple",
+    "city": "Antiguo Cuscatlán",
+    "stateRegion": "La Libertad",
+    "country": "El Salvador",
+    "status": "operating",
+    "location": "Antiguo Cuscatlán, La Libertad, El Salvador",
+    "coordinates": {
+      "lat": 13.683250887,
+      "lng": -89.246815468
+    }
+  },
+  {
+    "tosId": 4004670,
+    "name": "The Gila Valley Arizona Temple",
+    "slug": "the-gila-valley-arizona-temple",
+    "city": "Central",
+    "stateRegion": "Arizona",
+    "country": "United States",
+    "status": "operating",
+    "location": "Central, Arizona, United States",
+    "coordinates": {
+      "lat": 32.863092,
+      "lng": -109.78988
+    }
+  },
+  {
+    "tosId": 4004671,
+    "name": "Gilbert Arizona Temple",
+    "slug": "gilbert-arizona-temple",
+    "city": "Gilbert",
+    "stateRegion": "Arizona",
+    "country": "United States",
+    "status": "operating",
+    "location": "Gilbert, Arizona, United States"
+  },
+  {
+    "tosId": 4004672,
+    "name": "Phoenix Arizona Temple",
+    "slug": "phoenix-arizona-temple",
+    "city": "Phoenix",
+    "stateRegion": "Arizona",
+    "country": "United States",
+    "status": "operating",
+    "location": "Phoenix, Arizona, United States"
+  },
+  {
+    "tosId": 4005411,
+    "name": "Calgary Alberta Temple",
+    "slug": "calgary-alberta-temple",
+    "city": "Calgary",
+    "stateRegion": "Alberta",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Calgary, Alberta, Canada",
+    "coordinates": {
+      "lat": 51.140422,
+      "lng": -114.233325
+    }
+  },
+  {
+    "tosId": 4005412,
+    "name": "Córdoba Argentina Temple",
+    "slug": "cordoba-argentina-temple",
+    "city": "Córdoba",
+    "stateRegion": "",
+    "country": "Argentina",
+    "status": "operating",
+    "location": "Córdoba, Argentina",
+    "coordinates": {
+      "lat": -31.358655,
+      "lng": -64.245971
+    }
+  },
+  {
+    "tosId": 4005413,
+    "name": "Kansas City Missouri Temple",
+    "slug": "kansas-city-missouri-temple",
+    "city": "Kansas City",
+    "stateRegion": "Missouri",
+    "country": "United States",
+    "status": "operating",
+    "location": "Kansas City, Missouri, United States",
+    "coordinates": {
+      "lat": 39.220223,
+      "lng": -94.501224
+    }
+  },
+  {
+    "tosId": 4005414,
+    "name": "Philadelphia Pennsylvania Temple",
+    "slug": "philadelphia-pennsylvania-temple",
+    "city": "Philadelphia",
+    "stateRegion": "Pennsylvania",
+    "country": "United States",
+    "status": "operating",
+    "location": "Philadelphia, Pennsylvania, United States",
+    "coordinates": {
+      "lat": 39.959166,
+      "lng": -75.168157
+    }
+  },
+  {
+    "tosId": 4005415,
+    "name": "Rome Italy Temple",
+    "slug": "rome-italy-temple",
+    "city": "Rome",
+    "stateRegion": "Roma",
+    "country": "Italy",
+    "status": "operating",
+    "location": "Rome, Roma, Italy",
+    "coordinates": {
+      "lat": 41.9705,
+      "lng": 12.544971
+    }
+  },
+  {
+    "tosId": 4005658,
+    "name": "Trujillo Peru Temple",
+    "slug": "trujillo-peru-temple",
+    "city": "Trujillo",
+    "stateRegion": "La Libertad",
+    "country": "Peru",
+    "status": "operating",
+    "location": "Trujillo, La Libertad, Peru",
+    "coordinates": {
+      "lat": -8.100156,
+      "lng": -79.0586401
+    }
+  },
+  {
+    "tosId": 4007091,
+    "name": "Vancouver British Columbia Temple",
+    "slug": "vancouver-british-columbia-temple",
+    "city": "Langley",
+    "stateRegion": "British Columbia",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Langley, British Columbia, Canada",
+    "coordinates": {
+      "lat": 49.151223,
+      "lng": -122.657953
+    }
+  },
+  {
+    "tosId": 4007347,
+    "name": "Concepción Chile Temple",
+    "slug": "concepcion-chile-temple",
+    "city": "Concepcion",
+    "stateRegion": "",
+    "country": "Chile",
+    "status": "operating",
+    "location": "Concepcion, Chile",
+    "coordinates": {
+      "lat": -36.851198,
+      "lng": -73.05017
+    }
+  },
+  {
+    "tosId": 4007348,
+    "name": "Fort Lauderdale Florida Temple",
+    "slug": "fort-lauderdale-florida-temple",
+    "city": "Davie",
+    "stateRegion": "Florida",
+    "country": "United States",
+    "status": "operating",
+    "location": "Davie, Florida, United States",
+    "coordinates": {
+      "lat": 26.07052,
+      "lng": -80.356033
+    }
+  },
+  {
+    "tosId": 4007349,
+    "name": "Brigham City Utah Temple",
+    "slug": "brigham-city-utah-temple",
+    "city": "Brigham City",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Brigham City, Utah, United States",
+    "coordinates": {
+      "lat": 41.51,
+      "lng": -112.0153
+    }
+  },
+  {
+    "tosId": 4007350,
+    "name": "Sapporo Japan Temple",
+    "slug": "sapporo-japan-temple",
+    "city": "Atsubetsu-ku Sapporo",
+    "stateRegion": "Hokkaido",
+    "country": "Japan",
+    "status": "operating",
+    "location": "Atsubetsu-ku Sapporo, Hokkaido, Japan",
+    "coordinates": {
+      "lat": 43.024907,
+      "lng": 141.445671
+    }
+  },
+  {
+    "tosId": 4007351,
+    "name": "Fortaleza Brazil Temple",
+    "slug": "fortaleza-brazil-temple",
+    "city": "Fortaleza",
+    "stateRegion": "Ceara",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Fortaleza, Ceara, Brazil",
+    "coordinates": {
+      "lat": -3.747415,
+      "lng": -38.462151
+    }
+  },
+  {
+    "tosId": 4007811,
+    "name": "Payson Utah Temple",
+    "slug": "payson-utah-temple",
+    "city": "Payson",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Payson, Utah, United States",
+    "coordinates": {
+      "lat": 40.0289,
+      "lng": -111.7325
+    }
+  },
+  {
+    "tosId": 4009689,
+    "name": "Lisbon Portugal Temple",
+    "slug": "lisbon-portugal-temple",
+    "city": "Lisbon",
+    "stateRegion": "",
+    "country": "Portugal",
+    "status": "operating",
+    "location": "Lisbon, Portugal",
+    "coordinates": {
+      "lat": 38.77982244,
+      "lng": -9.0990981
+    }
+  },
+  {
+    "tosId": 4009690,
+    "name": "Indianapolis Indiana Temple",
+    "slug": "indianapolis-indiana-temple",
+    "city": "Carmel",
+    "stateRegion": "Indiana",
+    "country": "United States",
+    "status": "operating",
+    "location": "Carmel, Indiana, United States",
+    "coordinates": {
+      "lat": 39.955316,
+      "lng": -86.166339
+    }
+  },
+  {
+    "tosId": 4009691,
+    "name": "Urdaneta Philippines Temple",
+    "slug": "urdaneta-philippines-temple",
+    "city": "Urdaneta",
+    "stateRegion": "Pangasinan",
+    "country": "Philippines",
+    "status": "operating",
+    "location": "Urdaneta, Pangasinan, Philippines",
+    "coordinates": {
+      "lat": 15.938629374,
+      "lng": 120.581880885
+    }
+  },
+  {
+    "tosId": 4009692,
+    "name": "Hartford Connecticut Temple",
+    "slug": "hartford-connecticut-temple",
+    "city": "Farmington",
+    "stateRegion": "Connecticut",
+    "country": "United States",
+    "status": "operating",
+    "location": "Farmington, Connecticut, United States",
+    "coordinates": {
+      "lat": 41.737601,
+      "lng": -72.843914
+    }
+  },
+  {
+    "tosId": 4009693,
+    "name": "Tijuana Mexico Temple",
+    "slug": "tijuana-mexico-temple",
+    "city": "Tijuana",
+    "stateRegion": "Baja California",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Tijuana, Baja California, Mexico",
+    "coordinates": {
+      "lat": 32.488673,
+      "lng": -116.929389
+    }
+  },
+  {
+    "tosId": 4010937,
+    "name": "Winnipeg Manitoba Temple",
+    "slug": "winnipeg-manitoba-temple",
+    "city": "Winnipeg",
+    "stateRegion": "Manitoba",
+    "country": "Canada",
+    "status": "operating",
+    "location": "Winnipeg, Manitoba, Canada",
+    "coordinates": {
+      "lat": 49.801082,
+      "lng": -97.194666
+    }
+  },
+  {
+    "tosId": 4010938,
+    "name": "Meridian Idaho Temple",
+    "slug": "meridian-idaho-temple",
+    "city": "Meridian",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Meridian, Idaho, United States"
+  },
+  {
+    "tosId": 4010939,
+    "name": "Fort Collins Colorado Temple",
+    "slug": "fort-collins-colorado-temple",
+    "city": "Fort Collins",
+    "stateRegion": "Colorado",
+    "country": "United States",
+    "status": "operating",
+    "location": "Fort Collins, Colorado, United States",
+    "coordinates": {
+      "lat": 40.493956,
+      "lng": -105.03804
+    }
+  },
+  {
+    "tosId": 4012416,
+    "name": "Provo City Center Temple",
+    "slug": "provo-city-center-temple",
+    "city": "Provo",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Provo, Utah, United States",
+    "coordinates": {
+      "lat": 40.2338,
+      "lng": -111.6585
+    }
+  },
+  {
+    "tosId": 4012417,
+    "name": "Paris France Temple",
+    "slug": "paris-france-temple",
+    "city": "Le Chesnay",
+    "stateRegion": "",
+    "country": "France",
+    "status": "operating",
+    "location": "Le Chesnay, France",
+    "coordinates": {
+      "lat": 48.817883,
+      "lng": 2.122996
+    }
+  },
+  {
+    "tosId": 4012418,
+    "name": "Kinshasa Democratic Republic of the Congo Temple",
+    "slug": "kinshasa-democratic-republic-of-the-congo-temple",
+    "city": "Kinshasa",
+    "stateRegion": "",
+    "country": "Democratic Republic of the Congo",
+    "status": "operating",
+    "location": "Kinshasa, Democratic Republic of the Congo",
+    "coordinates": {
+      "lat": -4.327179837,
+      "lng": 15.273356464
+    }
+  },
+  {
+    "tosId": 4012419,
+    "name": "Durban South Africa Temple",
+    "slug": "durban-south-africa-temple",
+    "city": "Durban",
+    "stateRegion": "",
+    "country": "South Africa",
+    "status": "operating",
+    "location": "Durban, South Africa",
+    "coordinates": {
+      "lat": -29.708408256,
+      "lng": 31.074187056
+    }
+  },
+  {
+    "tosId": 4012420,
+    "name": "Barranquilla Colombia Temple",
+    "slug": "barranquilla-colombia-temple",
+    "city": "Barranquilla",
+    "stateRegion": "",
+    "country": "Colombia",
+    "status": "operating",
+    "location": "Barranquilla, Colombia",
+    "coordinates": {
+      "lat": 11.01680939,
+      "lng": -74.86260735
+    }
+  },
+  {
+    "tosId": 4012421,
+    "name": "Star Valley Wyoming Temple",
+    "slug": "star-valley-wyoming-temple",
+    "city": "Afton",
+    "stateRegion": "Wyoming",
+    "country": "United States",
+    "status": "operating",
+    "location": "Afton, Wyoming, United States",
+    "coordinates": {
+      "lat": 42.712263,
+      "lng": -110.932065
+    }
+  },
+  {
+    "tosId": 4017570,
+    "name": "Arequipa Peru Temple",
+    "slug": "arequipa-peru-temple",
+    "city": "Arequipa",
+    "stateRegion": "",
+    "country": "Peru",
+    "status": "operating",
+    "location": "Arequipa, Peru",
+    "coordinates": {
+      "lat": -16.3751903,
+      "lng": -71.538387
+    }
+  },
+  {
+    "tosId": 4017571,
+    "name": "Tucson Arizona Temple",
+    "slug": "tucson-arizona-temple",
+    "city": "Tucson",
+    "stateRegion": "Arizona",
+    "country": "United States",
+    "status": "operating",
+    "location": "Tucson, Arizona, United States",
+    "coordinates": {
+      "lat": 32.337937,
+      "lng": -110.948869
+    }
+  },
+  {
+    "tosId": 4028590,
+    "name": "Cedar City Utah Temple",
+    "slug": "cedar-city-utah-temple",
+    "city": "Cedar City",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Cedar City, Utah, United States",
+    "coordinates": {
+      "lat": 37.671741,
+      "lng": -113.096343
+    }
+  },
+  {
+    "tosId": 4028611,
+    "name": "Rio de Janeiro Brazil Temple",
+    "slug": "rio-de-janeiro-brazil-temple",
+    "city": "Rio de Janeiro",
+    "stateRegion": "",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Rio de Janeiro, Brazil",
+    "coordinates": {
+      "lat": -23.001296,
+      "lng": -43.399453
+    }
+  },
+  {
+    "tosId": 4069710,
+    "name": "Abidjan Ivory Coast Temple",
+    "slug": "abidjan-ivory-coast-temple",
+    "city": "Abidjan",
+    "stateRegion": "",
+    "country": "Côte d'Ivoire",
+    "status": "operating",
+    "location": "Abidjan, Côte d'Ivoire",
+    "coordinates": {
+      "lat": 5.362317,
+      "lng": -3.976839
+    }
+  },
+  {
+    "tosId": 4069711,
+    "name": "Port-au-Prince Haiti Temple",
+    "slug": "port-au-prince-haiti-temple",
+    "city": "Port-au-Prince",
+    "stateRegion": "",
+    "country": "Haiti",
+    "status": "operating",
+    "location": "Port-au-Prince, Haiti",
+    "coordinates": {
+      "lat": 18.529022,
+      "lng": -72.268169
+    }
+  },
+  {
+    "tosId": 4069712,
+    "name": "Bangkok Thailand Temple",
+    "slug": "bangkok-thailand-temple",
+    "city": "Bangkok",
+    "stateRegion": "",
+    "country": "Thailand",
+    "status": "operating",
+    "location": "Bangkok, Thailand",
+    "coordinates": {
+      "lat": 13.749546,
+      "lng": 100.562523
+    }
+  },
+  {
+    "tosId": 4086053,
+    "name": "Harare Zimbabwe Temple",
+    "slug": "harare-zimbabwe-temple",
+    "city": "Highlands",
+    "stateRegion": "Harare",
+    "country": "Zimbabwe",
+    "status": "operating",
+    "location": "Highlands, Harare, Zimbabwe",
+    "coordinates": {
+      "lat": -17.803533116,
+      "lng": 31.082298428
+    }
+  },
+  {
+    "tosId": 4086054,
+    "name": "Quito Ecuador Temple",
+    "slug": "quito-ecuador-temple",
+    "city": "Quito",
+    "stateRegion": "",
+    "country": "Ecuador",
+    "status": "operating",
+    "location": "Quito, Ecuador",
+    "coordinates": {
+      "lat": -0.21384135,
+      "lng": -78.44108273
+    }
+  },
+  {
+    "tosId": 4086055,
+    "name": "Belém Brazil Temple",
+    "slug": "belem-brazil-temple",
+    "city": "Belém",
+    "stateRegion": "Para",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Belém, Para, Brazil",
+    "coordinates": {
+      "lat": -1.387169,
+      "lng": -48.459868
+    }
+  },
+  {
+    "tosId": 4086056,
+    "name": "Lima Peru Los Olivos Temple",
+    "slug": "lima-peru-los-olivos-temple",
+    "city": "Los Olivos",
+    "stateRegion": "Lima",
+    "country": "Peru",
+    "status": "operating",
+    "location": "Los Olivos, Lima, Peru"
+  },
+  {
+    "tosId": 4098471,
+    "name": "Brasília Brazil Temple",
+    "slug": "brasilia-brazil-temple",
+    "city": "Brasilia",
+    "stateRegion": "",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Brasilia, Brazil",
+    "coordinates": {
+      "lat": -15.747401,
+      "lng": -47.8813509
+    }
+  },
+  {
+    "tosId": 4098472,
+    "name": "Alabang Philippines Temple",
+    "slug": "alabang-philippines-temple",
+    "city": "Manila",
+    "stateRegion": "",
+    "country": "Filippyne",
+    "status": "operating",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4098473,
+    "name": "Nairobi Kenya Temple",
+    "slug": "nairobi-kenya-temple",
+    "city": "Nairobi",
+    "stateRegion": "",
+    "country": "Kenya",
+    "status": "operating",
+    "location": "Nairobi, Kenya",
+    "coordinates": {
+      "lat": -1.265292793,
+      "lng": 36.739070818
+    }
+  },
+  {
+    "tosId": 4098474,
+    "name": "Pocatello Idaho Temple",
+    "slug": "pocatello-idaho-temple",
+    "city": "Pocatello",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Pocatello, Idaho, United States",
+    "coordinates": {
+      "lat": 42.915184,
+      "lng": -112.406441
+    }
+  },
+  {
+    "tosId": 4098475,
+    "name": "Saratoga Springs Utah Temple",
+    "slug": "saratoga-springs-utah-temple",
+    "city": "Saratoga Springs",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Saratoga Springs, Utah, United States",
+    "coordinates": {
+      "lat": 40.3491,
+      "lng": -111.9008
+    }
+  },
+  {
+    "tosId": 4108670,
+    "name": "Salta Argentina Temple",
+    "slug": "salta-argentina-temple",
+    "city": "Salta",
+    "stateRegion": "",
+    "country": "Argentina",
+    "status": "operating",
+    "location": "Salta, Argentina",
+    "coordinates": {
+      "lat": -24.837632854,
+      "lng": -65.469556272
+    }
+  },
+  {
+    "tosId": 4108671,
+    "name": "Bengaluru India Temple",
+    "slug": "bengaluru-india-temple",
+    "city": "Bangalore",
+    "stateRegion": "",
+    "country": "India",
+    "status": "construction",
+    "location": "Bangalore, India"
+  },
+  {
+    "tosId": 4108672,
+    "name": "Managua Nicaragua Temple",
+    "slug": "managua-nicaragua-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Nicaragua"
+  },
+  {
+    "tosId": 4108673,
+    "name": "Cagayan de Oro Philippines Temple",
+    "slug": "cagayan-de-oro-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4108674,
+    "name": "Layton Utah Temple",
+    "slug": "layton-utah-temple",
+    "city": "Layton",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Layton, Utah, United States",
+    "coordinates": {
+      "lat": 41.0839,
+      "lng": -111.9611
+    }
+  },
+  {
+    "tosId": 4108675,
+    "name": "Richmond Virginia Temple",
+    "slug": "richmond-virginia-temple",
+    "city": "Glen Allen",
+    "stateRegion": "Virginia",
+    "country": "United States",
+    "status": "operating",
+    "location": "Glen Allen, Virginia, United States",
+    "coordinates": {
+      "lat": 37.673,
+      "lng": -77.535
+    }
+  },
+  {
+    "tosId": 4108676,
+    "name": "Russia Temple",
+    "slug": "russia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Russia"
+  },
+  {
+    "tosId": 4114410,
+    "name": "Mendoza Argentina Temple",
+    "slug": "mendoza-argentina-temple",
+    "city": "Mendoza",
+    "stateRegion": "",
+    "country": "Argentina",
+    "status": "operating",
+    "location": "Mendoza, Argentina",
+    "coordinates": {
+      "lat": -32.863732355,
+      "lng": -68.882481374
+    }
+  },
+  {
+    "tosId": 4114411,
+    "name": "Salvador Brazil Temple",
+    "slug": "salvador-brazil-temple",
+    "city": "Salvador",
+    "stateRegion": "Bahia",
+    "country": "Brazil",
+    "status": "operating",
+    "location": "Salvador, Bahia, Brazil",
+    "coordinates": {
+      "lat": -12.9291,
+      "lng": -38.3864
+    }
+  },
+  {
+    "tosId": 4114412,
+    "name": "Feather River California Temple",
+    "slug": "feather-river-california-temple",
+    "city": "Yuba City",
+    "stateRegion": "California",
+    "country": "United States",
+    "status": "operating",
+    "location": "Yuba City, California, United States",
+    "coordinates": {
+      "lat": 39.146187591,
+      "lng": -121.639991833
+    }
+  },
+  {
+    "tosId": 4114413,
+    "name": "Phnom Penh Cambodia Temple",
+    "slug": "phnom-penh-cambodia-temple",
+    "city": "Phnom Penh",
+    "stateRegion": "",
+    "country": "Cambodia",
+    "status": "opening soon",
+    "location": "Phnom Penh, Cambodia"
+  },
+  {
+    "tosId": 4114414,
+    "name": "Praia Cape Verde Temple",
+    "slug": "praia-cape-verde-temple",
+    "city": "Praia",
+    "stateRegion": "",
+    "country": "Cape Verde",
+    "status": "operating",
+    "location": "Praia, Cape Verde",
+    "coordinates": {
+      "lat": 14.918543,
+      "lng": -23.511211
+    }
+  },
+  {
+    "tosId": 4114415,
+    "name": "Yigo Guam Temple",
+    "slug": "yigo-guam-temple",
+    "city": "Yigo",
+    "stateRegion": "",
+    "country": "Guam",
+    "status": "operating",
+    "location": "Yigo, Guam",
+    "coordinates": {
+      "lat": 13.5417,
+      "lng": 144.8901
+    }
+  },
+  {
+    "tosId": 4114416,
+    "name": "Puebla Mexico Temple",
+    "slug": "puebla-mexico-temple",
+    "city": "Puebla",
+    "stateRegion": "Puebla",
+    "country": "Mexico",
+    "status": "operating",
+    "location": "Puebla, Puebla, Mexico",
+    "coordinates": {
+      "lat": 19.0851,
+      "lng": -98.2356
+    }
+  },
+  {
+    "tosId": 4114417,
+    "name": "Auckland New Zealand Temple",
+    "slug": "auckland-new-zealand-temple",
+    "city": "Auckland",
+    "stateRegion": "",
+    "country": "New Zealand",
+    "status": "operating",
+    "location": "Auckland, New Zealand",
+    "coordinates": {
+      "lat": -36.993161,
+      "lng": 174.890212
+    }
+  },
+  {
+    "tosId": 4114418,
+    "name": "Lagos Nigeria Temple",
+    "slug": "lagos-nigeria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Nigeria"
+  },
+  {
+    "tosId": 4114419,
+    "name": "Davao Philippines Temple",
+    "slug": "davao-philippines-temple",
+    "city": "Davao",
+    "stateRegion": "",
+    "country": "Philippines",
+    "status": "operating",
+    "location": "Davao, Philippines",
+    "coordinates": {
+      "lat": 7.088659876,
+      "lng": 125.579854537
+    }
+  },
+  {
+    "tosId": 4114420,
+    "name": "San Juan Puerto Rico Temple",
+    "slug": "san-juan-puerto-rico-temple",
+    "city": "San Juan",
+    "stateRegion": "",
+    "country": "Puerto Rico",
+    "status": "operating",
+    "location": "San Juan, Puerto Rico",
+    "coordinates": {
+      "lat": 18.385709,
+      "lng": -66.0293
+    }
+  },
+  {
+    "tosId": 4114421,
+    "name": "Red Cliffs Utah Temple",
+    "slug": "red-cliffs-utah-temple",
+    "city": "St. George",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "St. George, Utah, United States",
+    "coordinates": {
+      "lat": 37.0964,
+      "lng": -113.6111
+    }
+  },
+  {
+    "tosId": 4119590,
+    "name": "Pago Pago American Samoa Temple",
+    "slug": "pago-pago-american-samoa-temple",
+    "city": "Tafuna",
+    "stateRegion": "Western District",
+    "country": "American Samoa",
+    "status": "construction",
+    "location": "Tafuna, Western District, American Samoa"
+  },
+  {
+    "tosId": 4119591,
+    "name": "Okinawa Japan Temple",
+    "slug": "okinawa-japan-temple",
+    "city": "Okinawa",
+    "stateRegion": "",
+    "country": "Japan",
+    "status": "operating",
+    "location": "Okinawa, Japan",
+    "coordinates": {
+      "lat": 26.3582,
+      "lng": 127.8016
+    }
+  },
+  {
+    "tosId": 4119592,
+    "name": "Neiafu Tonga Temple",
+    "slug": "neiafu-tonga-temple",
+    "city": "Neiafu Vava’u",
+    "stateRegion": "",
+    "country": "Tonga",
+    "status": "construction",
+    "location": "Neiafu Vava’u, Tonga"
+  },
+  {
+    "tosId": 4119593,
+    "name": "Deseret Peak Utah Temple",
+    "slug": "deseret-peak-utah-temple",
+    "city": "Tooele",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Tooele, Utah, United States",
+    "coordinates": {
+      "lat": 40.5372,
+      "lng": -112.2986
+    }
+  },
+  {
+    "tosId": 4119594,
+    "name": "Moses Lake Washington Temple",
+    "slug": "moses-lake-washington-temple",
+    "city": "Moses Lake",
+    "stateRegion": "Washington",
+    "country": "United States",
+    "status": "operating",
+    "location": "Moses Lake, Washington, United States",
+    "coordinates": {
+      "lat": 47.103509,
+      "lng": -119.271444
+    }
+  },
+  {
+    "tosId": 4119595,
+    "name": "San Pedro Sula Honduras Temple",
+    "slug": "san-pedro-sula-honduras-temple",
+    "city": "San Pedro Sula",
+    "stateRegion": "",
+    "country": "Honduras",
+    "status": "operating",
+    "location": "San Pedro Sula, Honduras",
+    "coordinates": {
+      "lat": 15.522532,
+      "lng": -88.036955
+    }
+  },
+  {
+    "tosId": 4119596,
+    "name": "Antofagasta Chile Temple",
+    "slug": "antofagasta-chile-temple",
+    "city": "Antofagasta",
+    "stateRegion": "",
+    "country": "Chile",
+    "status": "operating",
+    "location": "Antofagasta, Chile",
+    "coordinates": {
+      "lat": -23.571748339,
+      "lng": -70.394214607
+    }
+  },
+  {
+    "tosId": 4119597,
+    "name": "Budapest Hungary Temple",
+    "slug": "budapest-hungary-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Hungary"
+  },
+  {
+    "tosId": 4124790,
+    "name": "Freetown Sierra Leone Temple",
+    "slug": "freetown-sierra-leone-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Sierra Leone"
+  },
+  {
+    "tosId": 4124791,
+    "name": "Orem Utah Temple",
+    "slug": "orem-utah-temple",
+    "city": "Orem",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Orem, Utah, United States",
+    "coordinates": {
+      "lat": 40.2778,
+      "lng": -111.6958
+    }
+  },
+  {
+    "tosId": 4124792,
+    "name": "Port Moresby Papua New Guinea Temple",
+    "slug": "port-moresby-papua-new-guinea-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Papua New Guinea"
+  },
+  {
+    "tosId": 4124793,
+    "name": "Bentonville Arkansas Temple",
+    "slug": "bentonville-arkansas-temple",
+    "city": "Bentonville",
+    "stateRegion": "Arkansas",
+    "country": "United States",
+    "status": "operating",
+    "location": "Bentonville, Arkansas, United States",
+    "coordinates": {
+      "lat": 36.384858127,
+      "lng": -94.182733722
+    }
+  },
+  {
+    "tosId": 4124794,
+    "name": "Bacolod Philippines Temple",
+    "slug": "bacolod-philippines-temple",
+    "city": "Lanao Del Norte",
+    "stateRegion": "",
+    "country": "Philippines",
+    "status": "opening soon",
+    "location": "Lanao Del Norte, Philippines"
+  },
+  {
+    "tosId": 4124795,
+    "name": "McAllen Texas Temple",
+    "slug": "mcallen-texas-temple",
+    "city": "McAllen",
+    "stateRegion": "Texas",
+    "country": "United States",
+    "status": "operating",
+    "location": "McAllen, Texas, United States",
+    "coordinates": {
+      "lat": 26.268,
+      "lng": -98.2112
+    }
+  },
+  {
+    "tosId": 4124796,
+    "name": "Cobán Guatemala Temple",
+    "slug": "coban-guatemala-temple",
+    "city": "Coban",
+    "stateRegion": "",
+    "country": "Guatemala",
+    "status": "operating",
+    "location": "Coban, Guatemala",
+    "coordinates": {
+      "lat": 15.459,
+      "lng": -90.3643
+    }
+  },
+  {
+    "tosId": 4124797,
+    "name": "Taylorsville Utah Temple",
+    "slug": "taylorsville-utah-temple",
+    "city": "Taylorsville",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Taylorsville, Utah, United States",
+    "coordinates": {
+      "lat": 40.6675,
+      "lng": -111.9386
+    }
+  },
+  {
+    "tosId": 4130690,
+    "name": "Syracuse Utah Temple",
+    "slug": "syracuse-utah-temple",
+    "city": "Syracuse",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Syracuse, Utah, United States",
+    "coordinates": {
+      "lat": 41.0892,
+      "lng": -112.0644
+    }
+  },
+  {
+    "tosId": 4130710,
+    "name": "Bahía Blanca Argentina Temple",
+    "slug": "bahia-blanca-argentina-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "operating",
+    "location": "Argentina",
+    "coordinates": {
+      "lat": -38.6911345,
+      "lng": -62.23582782
+    }
+  },
+  {
+    "tosId": 4130711,
+    "name": "Tallahassee Florida Temple",
+    "slug": "tallahassee-florida-temple",
+    "city": "Tallahassee",
+    "stateRegion": "Florida",
+    "country": "United States",
+    "status": "operating",
+    "location": "Tallahassee, Florida, United States",
+    "coordinates": {
+      "lat": 30.5198,
+      "lng": -84.2382
+    }
+  },
+  {
+    "tosId": 4130712,
+    "name": "Lubumbashi Democratic Republic of the Congo Temple",
+    "slug": "lubumbashi-democratic-republic-of-the-congo-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Democratic Republic of the Congo"
+  },
+  {
+    "tosId": 4130713,
+    "name": "Pittsburgh Pennsylvania Temple",
+    "slug": "pittsburgh-pennsylvania-temple",
+    "city": "Cranberry Township",
+    "stateRegion": "Pennsylvania",
+    "country": "United States",
+    "status": "operating",
+    "location": "Cranberry Township, Pennsylvania, United States",
+    "coordinates": {
+      "lat": 40.694,
+      "lng": -80.1409
+    }
+  },
+  {
+    "tosId": 4130714,
+    "name": "Benin City Nigeria Temple",
+    "slug": "benin-city-nigeria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Nigeria"
+  },
+  {
+    "tosId": 4130715,
+    "name": "Dubai United Arab Emirates Temple",
+    "slug": "dubai-united-arab-emirates-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "United Arab Emirates"
+  },
+  {
+    "tosId": 4130716,
+    "name": "Shanghai People’s Republic of China Temple",
+    "slug": "shanghai-people’s-republic-of-china-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "China"
+  },
+  {
+    "tosId": 4134470,
+    "name": "Tarawa Kiribati Temple",
+    "slug": "tarawa-kiribati-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Kiribati"
+  },
+  {
+    "tosId": 4134471,
+    "name": "Port Vila Vanuatu Temple",
+    "slug": "port-vila-vanuatu-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Vanuatu"
+  },
+  {
+    "tosId": 4134472,
+    "name": "Lindon Utah Temple",
+    "slug": "lindon-utah-temple",
+    "city": "Lindon",
+    "stateRegion": "Utah",
+    "country": "United States",
+    "status": "operating",
+    "location": "Lindon, Utah, United States",
+    "coordinates": {
+      "lat": 40.3433,
+      "lng": -111.7208
+    }
+  },
+  {
+    "tosId": 4134473,
+    "name": "Miraflores Guatemala City Guatemala Temple",
+    "slug": "miraflores-guatemala-city-guatemala-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Guatemala"
+  },
+  {
+    "tosId": 4134474,
+    "name": "São Paulo East Brazil Temple",
+    "slug": "sao-paulo-east-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4134475,
+    "name": "Santa Cruz Bolivia Temple",
+    "slug": "santa-cruz-bolivia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Bolivia"
+  },
+  {
+    "tosId": 4138350,
+    "name": "Oslo Norway Temple",
+    "slug": "oslo-norway-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Norway"
+  },
+  {
+    "tosId": 4138351,
+    "name": "Brussels Belgium Temple",
+    "slug": "brussels-belgium-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Belgium"
+  },
+  {
+    "tosId": 4138352,
+    "name": "Vienna Austria Temple",
+    "slug": "vienna-austria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Austria"
+  },
+  {
+    "tosId": 4138353,
+    "name": "Kumasi Ghana Temple",
+    "slug": "kumasi-ghana-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Ghana"
+  },
+  {
+    "tosId": 4138354,
+    "name": "Beira Mozambique Temple",
+    "slug": "beira-mozambique-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mozambique"
+  },
+  {
+    "tosId": 4138355,
+    "name": "Cape Town South Africa Temple",
+    "slug": "cape-town-south-africa-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "South Africa"
+  },
+  {
+    "tosId": 4138356,
+    "name": "Singapore Temple",
+    "slug": "singapore-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Singapore"
+  },
+  {
+    "tosId": 4138357,
+    "name": "Belo Horizonte Brazil Temple",
+    "slug": "belo-horizonte-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4138358,
+    "name": "Cali Colombia Temple",
+    "slug": "cali-colombia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Colombia"
+  },
+  {
+    "tosId": 4138359,
+    "name": "Querétaro Mexico Temple",
+    "slug": "queretaro-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4138360,
+    "name": "Torreón Mexico Temple",
+    "slug": "torreon-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4138361,
+    "name": "Helena Montana Temple",
+    "slug": "helena-montana-temple",
+    "city": "Helena",
+    "stateRegion": "Montana",
+    "country": "United States",
+    "status": "operating",
+    "location": "Helena, Montana, United States",
+    "coordinates": {
+      "lat": 46.633642743,
+      "lng": -112.01921171
+    }
+  },
+  {
+    "tosId": 4138362,
+    "name": "Casper Wyoming Temple",
+    "slug": "casper-wyoming-temple",
+    "city": "Casper",
+    "stateRegion": "Wyoming",
+    "country": "United States",
+    "status": "operating",
+    "location": "Casper, Wyoming, United States",
+    "coordinates": {
+      "lat": 42.809064,
+      "lng": -106.361969
+    }
+  },
+  {
+    "tosId": 4138363,
+    "name": "Grand Junction Colorado Temple",
+    "slug": "grand-junction-colorado-temple",
+    "city": "Grand Junction",
+    "stateRegion": "Colorado",
+    "country": "United States",
+    "status": "operating",
+    "location": "Grand Junction, Colorado, United States",
+    "coordinates": {
+      "lat": 39.10133069,
+      "lng": -108.551275786
+    }
+  },
+  {
+    "tosId": 4138364,
+    "name": "Farmington New Mexico Temple",
+    "slug": "farmington-new-mexico-temple",
+    "city": "New Mexico",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "operating",
+    "location": "New Mexico, United States",
+    "coordinates": {
+      "lat": 36.768983,
+      "lng": -108.165561
+    }
+  },
+  {
+    "tosId": 4138365,
+    "name": "Burley Idaho Temple",
+    "slug": "burley-idaho-temple",
+    "city": "Burley",
+    "stateRegion": "Idaho",
+    "country": "United States",
+    "status": "operating",
+    "location": "Burley, Idaho, United States",
+    "coordinates": {
+      "lat": 42.526329424,
+      "lng": -113.765028671
+    }
+  },
+  {
+    "tosId": 4138366,
+    "name": "Willamette Valley Oregon Temple",
+    "slug": "willamette-valley-oregon-temple",
+    "city": "Oregon",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "opening soon",
+    "location": "Oregon, United States"
+  },
+  {
+    "tosId": 4138367,
+    "name": "Elko Nevada Temple",
+    "slug": "elko-nevada-temple",
+    "city": "Nevada",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "operating",
+    "location": "Nevada, United States",
+    "coordinates": {
+      "lat": 40.8524705,
+      "lng": -115.750011
+    }
+  },
+  {
+    "tosId": 4138368,
+    "name": "Yorba Linda California Temple",
+    "slug": "yorba-linda-california-temple",
+    "city": "California",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "opening soon",
+    "location": "California, United States"
+  },
+  {
+    "tosId": 4138369,
+    "name": "Smithfield Utah Temple",
+    "slug": "smithfield-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4138990,
+    "name": "Ephraim Utah Temple",
+    "slug": "ephraim-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "opening soon",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4142970,
+    "name": "Kaohsiung Taiwan Temple",
+    "slug": "kaohsiung-taiwan-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Taiwan"
+  },
+  {
+    "tosId": 4142971,
+    "name": "Tacloban City Philippines Temple",
+    "slug": "tacloban-city-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4142972,
+    "name": "Monrovia Liberia Temple",
+    "slug": "monrovia-liberia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Liberia"
+  },
+  {
+    "tosId": 4142973,
+    "name": "Kananga Democratic Republic of the Congo Temple",
+    "slug": "kananga-democratic-republic-of-the-congo-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Democratic Republic of the Congo"
+  },
+  {
+    "tosId": 4142974,
+    "name": "Antananarivo Madagascar Temple",
+    "slug": "antananarivo-madagascar-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Madagascar"
+  },
+  {
+    "tosId": 4142975,
+    "name": "Culiacán Mexico Temple",
+    "slug": "culiacan-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4142976,
+    "name": "Vitória Brazil Temple",
+    "slug": "vitoria-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4142977,
+    "name": "La Paz Bolivia Temple",
+    "slug": "la-paz-bolivia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Bolivia"
+  },
+  {
+    "tosId": 4142978,
+    "name": "Santiago West Chile Temple",
+    "slug": "santiago-west-chile-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Chile"
+  },
+  {
+    "tosId": 4142979,
+    "name": "Fort Worth Texas Temple",
+    "slug": "fort-worth-texas-temple",
+    "city": "Texas",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Texas, United States"
+  },
+  {
+    "tosId": 4142980,
+    "name": "Cody Wyoming Temple",
+    "slug": "cody-wyoming-temple",
+    "city": "Wyoming",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Wyoming, United States"
+  },
+  {
+    "tosId": 4142981,
+    "name": "Teton River Idaho Temple",
+    "slug": "teton-river-idaho-temple",
+    "city": "Idaho",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Idaho, United States"
+  },
+  {
+    "tosId": 4142982,
+    "name": "Heber Valley Utah Temple",
+    "slug": "heber-valley-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4148120,
+    "name": "Wellington New Zealand Temple",
+    "slug": "wellington-new-zealand-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "New Zealand"
+  },
+  {
+    "tosId": 4148121,
+    "name": "Brazzaville Republic of the Congo Temple",
+    "slug": "brazzaville-republic-of-the-congo-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Republic of the Congo"
+  },
+  {
+    "tosId": 4148122,
+    "name": "Barcelona Spain Temple",
+    "slug": "barcelona-spain-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Spain"
+  },
+  {
+    "tosId": 4148123,
+    "name": "Birmingham England Temple",
+    "slug": "birmingham-england-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "United Kingdom"
+  },
+  {
+    "tosId": 4148124,
+    "name": "Cusco Peru Temple",
+    "slug": "cusco-peru-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Peru"
+  },
+  {
+    "tosId": 4148125,
+    "name": "Maceió Brazil Temple",
+    "slug": "maceio-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4148126,
+    "name": "Santos Brazil Temple",
+    "slug": "santos-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4148127,
+    "name": "San Luis Potosí Mexico Temple",
+    "slug": "san-luis-potosi-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4148128,
+    "name": "Mexico City Benemérito Mexico Temple",
+    "slug": "mexico-city-benemerito-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4148129,
+    "name": "Tampa Florida Temple",
+    "slug": "tampa-florida-temple",
+    "city": "Florida",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Florida, United States"
+  },
+  {
+    "tosId": 4148130,
+    "name": "Knoxville Tennessee Temple",
+    "slug": "knoxville-tennessee-temple",
+    "city": "Tennessee",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Tennessee, United States"
+  },
+  {
+    "tosId": 4148131,
+    "name": "Cleveland Ohio Temple",
+    "slug": "cleveland-ohio-temple",
+    "city": "Ohio",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "opening soon",
+    "location": "Ohio, United States"
+  },
+  {
+    "tosId": 4148132,
+    "name": "Wichita Kansas Temple",
+    "slug": "wichita-kansas-temple",
+    "city": "Kansas",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Kansas, United States"
+  },
+  {
+    "tosId": 4148133,
+    "name": "Austin Texas Temple",
+    "slug": "austin-texas-temple",
+    "city": "Texas",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Texas, United States"
+  },
+  {
+    "tosId": 4148134,
+    "name": "Missoula Montana Temple",
+    "slug": "missoula-montana-temple",
+    "city": "Montana",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Montana, United States"
+  },
+  {
+    "tosId": 4148135,
+    "name": "Montpelier Idaho Temple",
+    "slug": "montpelier-idaho-temple",
+    "city": "Idaho",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Idaho, United States"
+  },
+  {
+    "tosId": 4148136,
+    "name": "Modesto California Temple",
+    "slug": "modesto-california-temple",
+    "city": "California",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "California, United States"
+  },
+  {
+    "tosId": 4153303,
+    "name": "Busan Korea Temple",
+    "slug": "busan-korea-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "South Korea"
+  },
+  {
+    "tosId": 4153304,
+    "name": "Naga Philippines Temple",
+    "slug": "naga-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4153305,
+    "name": "Santiago Philippines Temple",
+    "slug": "santiago-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4153306,
+    "name": "Eket Nigeria Temple",
+    "slug": "eket-nigeria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Nigeria"
+  },
+  {
+    "tosId": 4153307,
+    "name": "Chiclayo Peru Temple",
+    "slug": "chiclayo-peru-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Peru"
+  },
+  {
+    "tosId": 4153308,
+    "name": "Buenos Aires City Center Argentina Temple",
+    "slug": "buenos-aires-city-center-argentina-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Argentina"
+  },
+  {
+    "tosId": 4153309,
+    "name": "Londrina Brazil Temple",
+    "slug": "londrina-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4153310,
+    "name": "Ribeirão Prêto Brazil Temple",
+    "slug": "ribeirao-preto-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4153311,
+    "name": "Huehuetenango Guatemala Temple",
+    "slug": "huehuetenango-guatemala-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Guatemala"
+  },
+  {
+    "tosId": 4153312,
+    "name": "Jacksonville Florida Temple",
+    "slug": "jacksonville-florida-temple",
+    "city": "Florida",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Florida, United States"
+  },
+  {
+    "tosId": 4153313,
+    "name": "Grand Rapids Michigan Temple",
+    "slug": "grand-rapids-michigan-temple",
+    "city": "Michigan",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Michigan, United States"
+  },
+  {
+    "tosId": 4153314,
+    "name": "Fairview Texas Temple",
+    "slug": "fairview-texas-temple",
+    "city": "Texas",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Texas, United States"
+  },
+  {
+    "tosId": 4153315,
+    "name": "Lone Mountain Nevada Temple",
+    "slug": "lone-mountain-nevada-temple",
+    "city": "Nevada",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Nevada, United States"
+  },
+  {
+    "tosId": 4153316,
+    "name": "Tacoma Washington Temple",
+    "slug": "tacoma-washington-temple",
+    "city": "Washington",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Washington, United States"
+  },
+  {
+    "tosId": 4153317,
+    "name": "Cuernavaca Mexico Temple",
+    "slug": "cuernavaca-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4153318,
+    "name": "Pachuca Mexico Temple",
+    "slug": "pachuca-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4153319,
+    "name": "Toluca Mexico Temple",
+    "slug": "toluca-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4153320,
+    "name": "Tula Mexico Temple",
+    "slug": "tula-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4156606,
+    "name": "Retalhuleu Guatemala Temple",
+    "slug": "retalhuleu-guatemala-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Guatemala"
+  },
+  {
+    "tosId": 4156607,
+    "name": "Iquitos Peru Temple",
+    "slug": "iquitos-peru-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Peru"
+  },
+  {
+    "tosId": 4156608,
+    "name": "Teresina Brazil Temple",
+    "slug": "teresina-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4156609,
+    "name": "Natal Brazil Temple",
+    "slug": "natal-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4156610,
+    "name": "Tuguegarao City Philippines Temple",
+    "slug": "tuguegarao-city-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4156611,
+    "name": "Iloilo Philippines Temple",
+    "slug": "iloilo-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4156612,
+    "name": "Jakarta Indonesia Temple",
+    "slug": "jakarta-indonesia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Indonesia"
+  },
+  {
+    "tosId": 4156613,
+    "name": "Hamburg Germany Temple",
+    "slug": "hamburg-germany-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Germany"
+  },
+  {
+    "tosId": 4156614,
+    "name": "Lethbridge Alberta Temple",
+    "slug": "lethbridge-alberta-temple",
+    "city": "Alberta",
+    "stateRegion": "",
+    "country": "Canada",
+    "status": "construction",
+    "location": "Alberta, Canada"
+  },
+  {
+    "tosId": 4156615,
+    "name": "Sunnyvale California Temple",
+    "slug": "sunnyvale-california-temple",
+    "city": "California",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "California, United States"
+  },
+  {
+    "tosId": 4156616,
+    "name": "Bakersfield California Temple",
+    "slug": "bakersfield-california-temple",
+    "city": "California",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "California, United States"
+  },
+  {
+    "tosId": 4156617,
+    "name": "Springfield Missouri Temple",
+    "slug": "springfield-missouri-temple",
+    "city": "Missouri",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Missouri, United States"
+  },
+  {
+    "tosId": 4156618,
+    "name": "Winchester Virginia Temple",
+    "slug": "winchester-virginia-temple",
+    "city": "Virginia",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Virginia, United States"
+  },
+  {
+    "tosId": 4156619,
+    "name": "Charlotte North Carolina Temple",
+    "slug": "charlotte-north-carolina-temple",
+    "city": "North Carolina",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "North Carolina, United States"
+  },
+  {
+    "tosId": 4156620,
+    "name": "Harrisburg Pennsylvania Temple",
+    "slug": "harrisburg-pennsylvania-temple",
+    "city": "Pennsylvania",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Pennsylvania, United States"
+  },
+  {
+    "tosId": 4160385,
+    "name": "Savai'i Samoa Temple ",
+    "slug": "savai'i-samoa-temple-",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Samoa"
+  },
+  {
+    "tosId": 4160386,
+    "name": "Cancún Mexico Temple",
+    "slug": "cancun-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4160387,
+    "name": "Piura Peru Temple",
+    "slug": "piura-peru-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Peru"
+  },
+  {
+    "tosId": 4160388,
+    "name": "Huancayo Peru Temple",
+    "slug": "huancayo-peru-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Peru"
+  },
+  {
+    "tosId": 4160389,
+    "name": "Viña del Mar Chile Temple",
+    "slug": "vina-del-mar-chile-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Chile"
+  },
+  {
+    "tosId": 4160390,
+    "name": "Goiânia Brazil Temple",
+    "slug": "goiania-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4160391,
+    "name": "João Pessoa Brazil Temple",
+    "slug": "joao-pessoa-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "construction",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4160392,
+    "name": "Calabar Nigeria Temple",
+    "slug": "calabar-nigeria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Nigeria"
+  },
+  {
+    "tosId": 4160393,
+    "name": "Cape Coast Ghana Temple",
+    "slug": "cape-coast-ghana-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Ghana"
+  },
+  {
+    "tosId": 4160394,
+    "name": "Luanda Angola Temple",
+    "slug": "luanda-angola-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Angola"
+  },
+  {
+    "tosId": 4160395,
+    "name": "Mbuji-Mayi Democratic Republic of the Congo Temple",
+    "slug": "mbuji-mayi-democratic-republic-of-the-congo-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Democratic Republic of the Congo"
+  },
+  {
+    "tosId": 4160396,
+    "name": "Laoag Philippines Temple",
+    "slug": "laoag-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4160397,
+    "name": "Osaka Japan Temple",
+    "slug": "osaka-japan-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Japan"
+  },
+  {
+    "tosId": 4160398,
+    "name": "Colorado Springs Colorado Temple",
+    "slug": "colorado-springs-colorado-temple",
+    "city": "Colorado",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Colorado, United States"
+  },
+  {
+    "tosId": 4160399,
+    "name": "Tulsa Oklahoma Temple",
+    "slug": "tulsa-oklahoma-temple",
+    "city": "Oklahoma",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Oklahoma, United States"
+  },
+  {
+    "tosId": 4160400,
+    "name": "Roanoke Virginia Temple",
+    "slug": "roanoke-virginia-temple",
+    "city": "Virginia",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Virginia, United States"
+  },
+  {
+    "tosId": 4160401,
+    "name": "Kahului Hawaii Temple",
+    "slug": "kahului-hawaii-temple",
+    "city": "Hawaii",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Hawaii, United States"
+  },
+  {
+    "tosId": 4160402,
+    "name": "Fairbanks Alaska Temple",
+    "slug": "fairbanks-alaska-temple",
+    "city": "Alaska",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Alaska, United States"
+  },
+  {
+    "tosId": 4160403,
+    "name": "Vancouver Washington Temple",
+    "slug": "vancouver-washington-temple",
+    "city": "Washington",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "construction",
+    "location": "Washington, United States"
+  },
+  {
+    "tosId": 4160404,
+    "name": "Ulaanbaatar Mongolia Temple",
+    "slug": "ulaanbaatar-mongolia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mongolia"
+  },
+  {
+    "tosId": 4163867,
+    "name": "Chihuahua Mexico Temple",
+    "slug": "chihuahua-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4163868,
+    "name": "Uturoa French Polynesia Temple",
+    "slug": "uturoa-french-polynesia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "French Polynesia"
+  },
+  {
+    "tosId": 4163869,
+    "name": "Maracaibo Venezuela Temple",
+    "slug": "maracaibo-venezuela-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Venezuela"
+  },
+  {
+    "tosId": 4163870,
+    "name": "Florianopolis Brazil Temple",
+    "slug": "florianopolis-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4163871,
+    "name": "Rosario Argentina Temple",
+    "slug": "rosario-argentina-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Argentina"
+  },
+  {
+    "tosId": 4163872,
+    "name": "Edinburgh Scotland Temple",
+    "slug": "edinburgh-scotland-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "United Kingdom"
+  },
+  {
+    "tosId": 4163873,
+    "name": "Brisbane Australia South Temple",
+    "slug": "brisbane-australia-south-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Australia"
+  },
+  {
+    "tosId": 4163874,
+    "name": "Honolulu Hawaii Temple",
+    "slug": "honolulu-hawaii-temple",
+    "city": "Hawaii",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Hawaii, United States"
+  },
+  {
+    "tosId": 4163875,
+    "name": "Victoria British Columbia Temple",
+    "slug": "victoria-british-columbia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Canada"
+  },
+  {
+    "tosId": 4163876,
+    "name": "Yuma Arizona Temple",
+    "slug": "yuma-arizona-temple",
+    "city": "Arizona",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Arizona, United States"
+  },
+  {
+    "tosId": 4163877,
+    "name": "Fort Bend Texas Temple",
+    "slug": "fort-bend-texas-temple",
+    "city": "Texas",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Texas, United States"
+  },
+  {
+    "tosId": 4163878,
+    "name": "Des Moines Iowa Temple",
+    "slug": "des-moines-iowa-temple",
+    "city": "Iowa",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Iowa, United States"
+  },
+  {
+    "tosId": 4163879,
+    "name": "Cincinnati Ohio Temple",
+    "slug": "cincinnati-ohio-temple",
+    "city": "Ohio",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Ohio, United States"
+  },
+  {
+    "tosId": 4163880,
+    "name": "Lehi Utah Temple",
+    "slug": "lehi-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4163881,
+    "name": "West Jordan Utah Temple",
+    "slug": "west-jordan-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4168027,
+    "name": "Queen Creek Arizona Temple",
+    "slug": "queen-creek-arizona-temple",
+    "city": "Arizona",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Arizona, United States"
+  },
+  {
+    "tosId": 4168028,
+    "name": "Dublin Ireland Temple",
+    "slug": "dublin-ireland-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Ireland"
+  },
+  {
+    "tosId": 4168029,
+    "name": "Juchitán de Zaragoza Mexico Temple",
+    "slug": "juchitan-de-zaragoza-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4168030,
+    "name": "Santa Ana El Salvador Temple",
+    "slug": "santa-ana-el-salvador-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "El Salvador"
+  },
+  {
+    "tosId": 4168031,
+    "name": "Medellín Colombia Temple",
+    "slug": "medellin-colombia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Colombia"
+  },
+  {
+    "tosId": 4168032,
+    "name": "Santiago Dominican Republic Temple",
+    "slug": "santiago-dominican-republic-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Dominican Republic"
+  },
+  {
+    "tosId": 4168033,
+    "name": "Puerto Montt Chile Temple",
+    "slug": "puerto-montt-chile-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Chile"
+  },
+  {
+    "tosId": 4168034,
+    "name": "Milan Italy Temple",
+    "slug": "milan-italy-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Italy"
+  },
+  {
+    "tosId": 4168035,
+    "name": "Abuja Nigeria Temple",
+    "slug": "abuja-nigeria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Nigeria"
+  },
+  {
+    "tosId": 4168036,
+    "name": "Kampala Uganda Temple",
+    "slug": "kampala-uganda-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Uganda"
+  },
+  {
+    "tosId": 4168037,
+    "name": "Maputo Mozambique Temple",
+    "slug": "maputo-mozambique-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mozambique"
+  },
+  {
+    "tosId": 4168038,
+    "name": "Coeur d'Alene Idaho Temple ",
+    "slug": "coeur-d'alene-idaho-temple-",
+    "city": "Idaho",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Idaho, United States"
+  },
+  {
+    "tosId": 4168039,
+    "name": "El Paso Texas Temple",
+    "slug": "el-paso-texas-temple",
+    "city": "Texas",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Texas, United States"
+  },
+  {
+    "tosId": 4168040,
+    "name": "Huntsville Alabama Temple",
+    "slug": "huntsville-alabama-temple",
+    "city": "Alabama",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Alabama, United States"
+  },
+  {
+    "tosId": 4168041,
+    "name": "Milwaukee Wisconsin Temple",
+    "slug": "milwaukee-wisconsin-temple",
+    "city": "Wisconsin",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Wisconsin, United States"
+  },
+  {
+    "tosId": 4168042,
+    "name": "Summit New Jersey Temple",
+    "slug": "summit-new-jersey-temple",
+    "city": "New Jersey",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "New Jersey, United States"
+  },
+  {
+    "tosId": 4168043,
+    "name": "Price Utah Temple",
+    "slug": "price-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4171151,
+    "name": "Caldwell Idaho Temple",
+    "slug": "caldwell-idaho-temple",
+    "city": "Idaho",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Idaho, United States"
+  },
+  {
+    "tosId": 4171152,
+    "name": "Flagstaff Arizona Temple",
+    "slug": "flagstaff-arizona-temple",
+    "city": "Arizona",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Arizona, United States"
+  },
+  {
+    "tosId": 4171153,
+    "name": "Spanish Fork Utah Temple",
+    "slug": "spanish-fork-utah-temple",
+    "city": "Utah",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Utah, United States"
+  },
+  {
+    "tosId": 4171154,
+    "name": "Reynosa Mexico Temple",
+    "slug": "reynosa-mexico-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Mexico"
+  },
+  {
+    "tosId": 4171155,
+    "name": "Chorrillos Peru Temple",
+    "slug": "chorrillos-peru-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Peru"
+  },
+  {
+    "tosId": 4171156,
+    "name": "Rivera Uruguay Temple",
+    "slug": "rivera-uruguay-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Uruguay"
+  },
+  {
+    "tosId": 4171157,
+    "name": "Campo Grande Brazil Temple",
+    "slug": "campo-grande-brazil-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Brazil"
+  },
+  {
+    "tosId": 4171158,
+    "name": "Porto Portugal Temple",
+    "slug": "porto-portugal-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Portugal"
+  },
+  {
+    "tosId": 4171159,
+    "name": "Uyo Nigeria Temple",
+    "slug": "uyo-nigeria-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Nigeria"
+  },
+  {
+    "tosId": 4171160,
+    "name": "San Jose del Monte Philippines Temple",
+    "slug": "san-jose-del-monte-philippines-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Philippines"
+  },
+  {
+    "tosId": 4171161,
+    "name": "Nouméa New Caledonia Temple",
+    "slug": "noumea-new-caledonia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "New Caledonia"
+  },
+  {
+    "tosId": 4171162,
+    "name": "Liverpool Australia Temple",
+    "slug": "liverpool-australia-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Australia"
+  },
+  {
+    "tosId": 4171163,
+    "name": "Rapid City South Dakota Temple",
+    "slug": "rapid-city-south-dakota-temple",
+    "city": "South Dakota",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "South Dakota, United States"
+  },
+  {
+    "tosId": 4171164,
+    "name": "Greenville South Carolina Temple",
+    "slug": "greenville-south-carolina-temple",
+    "city": "South Carolina",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "South Carolina, United States"
+  },
+  {
+    "tosId": 4171165,
+    "name": "Norfolk Virginia Temple",
+    "slug": "norfolk-virginia-temple",
+    "city": "Virginia",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Virginia, United States"
+  },
+  {
+    "tosId": 4176171,
+    "name": "Portland Maine Temple",
+    "slug": "portland-maine-temple",
+    "city": "Maine",
+    "stateRegion": "",
+    "country": "United States",
+    "status": "announced",
+    "location": "Maine, United States"
+  },
+  {
+    "tosId": 4177309,
+    "name": "Marysville Washington Temple",
+    "slug": "marysville-washington-temple",
+    "city": "",
+    "stateRegion": "",
+    "country": "",
+    "status": "announced",
+    "location": "Location Not Available"
+  }
+]
