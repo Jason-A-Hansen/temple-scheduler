@@ -2,11 +2,11 @@ chrome.runtime.onInstalled.addListener(() => {
   console.log('Temple Appointment Finder installed');
 
   chrome.storage.local.set({
-    radius: 25,
+    radius: 10,
     dateRange: 7,
     ordinanceType: 'PROXY_ENDOWMENT',
     gender: 'MALE',
-    inclSpouse: true
+    inclSpouse: false
   });
 });
 

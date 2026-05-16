@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   setupEventListeners();
   loadSavedSettings();
   initializeDatePicker();
+  updatePatronLabels();
 });
 
 async function loadTemplesData() {
@@ -20,9 +21,53 @@ async function loadTemplesData() {
 
 function setupEventListeners() {
   document.getElementById('date-picker').addEventListener('change', handleDateSelect);
+  document.getElementById('date-picker-btn').addEventListener('click', () => {
+    document.getElementById('date-picker').showPicker();
+  });
   document.getElementById('search-btn').addEventListener('click', handleSearch);
   document.getElementById('back-btn').addEventListener('click', showSearchSection);
   document.getElementById('retry-btn').addEventListener('click', showSearchSection);
+  document.getElementById('ordinance-type').addEventListener('change', handleOrdinanceChange);
+  document.getElementById('gender').addEventListener('change', updatePatronLabels);
+  document.getElementById('incl-spouse').addEventListener('change', updatePatronLabels);
+  document.getElementById('patron-count').addEventListener('input', updatePatronLabels);
+  document.getElementById('male-patron-count').addEventListener('input', updatePatronLabels);
+  document.getElementById('female-patron-count').addEventListener('input', updatePatronLabels);
+}
+
+function handleOrdinanceChange() {
+  const ordinanceType = document.getElementById('ordinance-type').value;
+  const isInitiatory = ordinanceType === 'PROXY_INITIATORY';
+
+  document.getElementById('patron-count-group').classList.toggle('hidden', isInitiatory);
+  document.getElementById('initiatory-patrons-group').classList.toggle('hidden', !isInitiatory);
+
+  updatePatronLabels();
+}
+
+function updatePatronLabels() {
+  const ordinanceType = document.getElementById('ordinance-type').value;
+  const isInitiatory = ordinanceType === 'PROXY_INITIATORY';
+
+  if (isInitiatory) {
+    const gender = document.getElementById('gender').value;
+    const inclSpouse = document.getElementById('incl-spouse').checked;
+    const malePatronCount = parseInt(document.getElementById('male-patron-count').value) || 0;
+    const femalePatronCount = parseInt(document.getElementById('female-patron-count').value) || 0;
+
+    const userIsMale = gender === 'MALE';
+    const maleTotal = malePatronCount + (userIsMale ? 1 : 0) + (inclSpouse && !userIsMale ? 1 : 0);
+    const femaleTotal = femalePatronCount + (!userIsMale ? 1 : 0) + (inclSpouse && userIsMale ? 1 : 0);
+
+    document.getElementById('male-patron-label').textContent = `Male (${maleTotal} total):`;
+    document.getElementById('female-patron-label').textContent = `Female (${femaleTotal} total):`;
+  } else {
+    const patronCount = parseInt(document.getElementById('patron-count').value) || 1;
+    const inclSpouse = document.getElementById('incl-spouse').checked;
+    const total = patronCount + (inclSpouse ? 1 : 0);
+
+    document.getElementById('patron-count-label').textContent = `Number of Patrons (total: ${total}):`;
+  }
 }
 
 function initializeDatePicker() {
@@ -93,12 +138,19 @@ function renderSelectedDates() {
 }
 
 function loadSavedSettings() {
-  chrome.storage.local.get(['radius', 'patronCount', 'ordinanceType', 'gender', 'inclSpouse'], (result) => {
+  chrome.storage.local.get(['radius', 'patronCount', 'malePatronCount', 'femalePatronCount', 'ordinanceType', 'gender', 'inclSpouse'], (result) => {
     if (result.radius) document.getElementById('radius').value = result.radius;
     if (result.patronCount) document.getElementById('patron-count').value = result.patronCount;
-    if (result.ordinanceType) document.getElementById('ordinance-type').value = result.ordinanceType;
+    if (result.malePatronCount) document.getElementById('male-patron-count').value = result.malePatronCount;
+    if (result.femalePatronCount) document.getElementById('female-patron-count').value = result.femalePatronCount;
+    if (result.ordinanceType) {
+      document.getElementById('ordinance-type').value = result.ordinanceType;
+      handleOrdinanceChange();
+    }
     if (result.gender) document.getElementById('gender').value = result.gender;
     if (result.inclSpouse !== undefined) document.getElementById('incl-spouse').checked = result.inclSpouse;
+
+    updatePatronLabels();
   });
 }
 
@@ -106,6 +158,8 @@ function saveSettings() {
   const settings = {
     radius: document.getElementById('radius').value,
     patronCount: document.getElementById('patron-count').value,
+    malePatronCount: document.getElementById('male-patron-count').value,
+    femalePatronCount: document.getElementById('female-patron-count').value,
     ordinanceType: document.getElementById('ordinance-type').value,
     gender: document.getElementById('gender').value,
     inclSpouse: document.getElementById('incl-spouse').checked
@@ -138,10 +192,22 @@ async function handleSearch() {
     const userLocation = await getUserLocation();
 
     const radius = parseInt(document.getElementById('radius').value);
-    const patronCount = parseInt(document.getElementById('patron-count').value);
     const ordinanceType = document.getElementById('ordinance-type').value;
+    const isInitiatory = ordinanceType === 'PROXY_INITIATORY';
+
+    const patronCount = parseInt(document.getElementById('patron-count').value);
     const gender = document.getElementById('gender').value;
     const inclSpouse = document.getElementById('incl-spouse').checked;
+
+    let malePatronCount, femalePatronCount;
+    if (isInitiatory) {
+      const maleInput = parseInt(document.getElementById('male-patron-count').value) || 0;
+      const femaleInput = parseInt(document.getElementById('female-patron-count').value) || 0;
+      const userIsMale = gender === 'MALE';
+
+      malePatronCount = maleInput + (userIsMale ? 1 : 0) + (inclSpouse && !userIsMale ? 1 : 0);
+      femalePatronCount = femaleInput + (!userIsMale ? 1 : 0) + (inclSpouse && userIsMale ? 1 : 0);
+    }
 
     const nearbyTemples = findNearbyTemples(userLocation.lat, userLocation.lng, radius, templesData);
 
@@ -183,7 +249,13 @@ async function handleSearch() {
       }
 
       console.log(`${temple.name}: Found ${allSessions.length} total sessions`);
-      const filteredSessions = filterSessionsByTime(allSessions, timeFilters, patronCount, gender, inclSpouse);
+      const filteredSessions = filterSessionsByTime(
+        allSessions,
+        timeFilters,
+        isInitiatory ? { male: malePatronCount, female: femalePatronCount } : patronCount,
+        gender,
+        inclSpouse
+      );
       console.log(`${temple.name}: After filtering, ${filteredSessions.length} sessions`);
 
       results.push({
@@ -198,7 +270,13 @@ async function handleSearch() {
       await new Promise(resolve => setTimeout(resolve, 100));
     }
 
-    displayResults(results, timeFilters, gender, inclSpouse);
+    displayResults(
+      results,
+      timeFilters,
+      gender,
+      inclSpouse,
+      isInitiatory ? { male: malePatronCount, female: femalePatronCount } : patronCount
+    );
   } catch (error) {
     console.error('Search error:', error);
     showError(error.message || 'An error occurred while searching. Please try again.');
@@ -225,25 +303,31 @@ function filterSessionsByTime(sessions, timeFilters, minPatrons = 1, gender = 'M
 
   const seatsFiltered = timeFiltered.filter(session => {
     if (session.appointmentType === 'PROXY_ENDOWMENT') {
+      const patronCount = typeof minPatrons === 'object' ? minPatrons.male : minPatrons;
       const availableSeats = session.details?.remainingOnlineSeatsAvailable || 0;
-      return availableSeats >= minPatrons;
+      return availableSeats >= patronCount;
     } else if (session.appointmentType === 'PROXY_INITIATORY') {
       const maleSeats = session.details?.maleSeatsAvailable || 0;
       const femaleSeats = session.details?.femaleSeatsAvailable || 0;
 
-      if (inclSpouse) {
-        return maleSeats >= minPatrons && femaleSeats >= minPatrons;
+      if (typeof minPatrons === 'object') {
+        return maleSeats >= minPatrons.male && femaleSeats >= minPatrons.female;
       } else {
-        const primarySeats = gender === 'MALE' ? maleSeats : femaleSeats;
-        return primarySeats >= minPatrons;
+        if (inclSpouse) {
+          return maleSeats >= minPatrons && femaleSeats >= minPatrons;
+        } else {
+          const primarySeats = gender === 'MALE' ? maleSeats : femaleSeats;
+          return primarySeats >= minPatrons;
+        }
       }
     } else {
+      const patronCount = typeof minPatrons === 'object' ? minPatrons.male : minPatrons;
       const availableSeats = session.details?.seatsAvailable || 0;
-      return availableSeats >= minPatrons;
+      return availableSeats >= patronCount;
     }
   });
 
-  console.log(`Seats filter (min ${minPatrons}): ${timeFiltered.length} -> ${seatsFiltered.length} sessions`);
+  console.log(`Seats filter (min ${JSON.stringify(minPatrons)}): ${timeFiltered.length} -> ${seatsFiltered.length} sessions`);
 
   if (seatsFiltered.length > 0) {
     console.log('Sample session:', seatsFiltered[0]);
@@ -257,7 +341,7 @@ function updateProgress(completed, total) {
   progressText.textContent = `${completed} / ${total} temples searched`;
 }
 
-function displayResults(results, timeFilters, gender, inclSpouse) {
+function displayResults(results, timeFilters, gender, inclSpouse, patronCount) {
   const container = document.getElementById('results-container');
   container.innerHTML = '';
 
@@ -277,14 +361,14 @@ function displayResults(results, timeFilters, gender, inclSpouse) {
   }
 
   resultsWithAvailability.forEach(result => {
-    const card = createTempleCard(result, gender, inclSpouse);
+    const card = createTempleCard(result, gender, inclSpouse, patronCount);
     container.appendChild(card);
   });
 
   showResultsSection();
 }
 
-function createTempleCard(result, gender = 'MALE', inclSpouse = false) {
+function createTempleCard(result, gender = 'MALE', inclSpouse = false, patronCount = 1) {
   const { temple, sessions } = result;
 
   const card = document.createElement('div');
@@ -342,23 +426,31 @@ function createTempleCard(result, gender = 'MALE', inclSpouse = false) {
     const seatsLabel = document.createElement('div');
     seatsLabel.className = 'session-seats';
 
-    let seats = 0;
+    let seatText = '';
     if (session.appointmentType === 'PROXY_ENDOWMENT') {
-      seats = session.details?.remainingOnlineSeatsAvailable || 0;
+      const seats = session.details?.remainingOnlineSeatsAvailable || 0;
+      seatText = `${seats} seat${seats !== 1 ? 's' : ''}`;
     } else if (session.appointmentType === 'PROXY_INITIATORY') {
       const maleSeats = session.details?.maleSeatsAvailable || 0;
       const femaleSeats = session.details?.femaleSeatsAvailable || 0;
 
-      if (inclSpouse) {
-        seats = Math.min(maleSeats, femaleSeats);
+      if (typeof patronCount === 'object') {
+        seatText = `${maleSeats}M / ${femaleSeats}F`;
       } else {
-        seats = gender === 'MALE' ? maleSeats : femaleSeats;
+        if (inclSpouse) {
+          const seats = Math.min(maleSeats, femaleSeats);
+          seatText = `${seats} seat${seats !== 1 ? 's' : ''}`;
+        } else {
+          const seats = gender === 'MALE' ? maleSeats : femaleSeats;
+          seatText = `${seats} seat${seats !== 1 ? 's' : ''}`;
+        }
       }
     } else {
-      seats = session.details?.seatsAvailable || 0;
+      const seats = session.details?.seatsAvailable || 0;
+      seatText = `${seats} seat${seats !== 1 ? 's' : ''}`;
     }
 
-    seatsLabel.textContent = `${seats} seat${seats !== 1 ? 's' : ''}`;
+    seatsLabel.textContent = seatText;
 
     sessionItem.appendChild(dateTimeLabel);
     sessionItem.appendChild(seatsLabel);

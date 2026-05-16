@@ -43,6 +43,10 @@ main {
   display: none;
 }
 
+.hidden {
+  display: none !important;
+}
+
 .form-group {
   margin-bottom: 16px;
 }
@@ -321,4 +325,18 @@ footer {
 .disclaimer {
   font-size: 11px;
   color: #999;
+}
+
+.calendar-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+
+.calendar-btn:hover {
+  transform: scale(1.1);
 }
