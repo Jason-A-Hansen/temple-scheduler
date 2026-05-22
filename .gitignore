@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+
+# Local development/agent configurations
+.claude/
+.playwright-mcp/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log

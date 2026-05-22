@@ -1,0 +1,21 @@
+{
+  "name": "temple-scheduler",
+  "version": "1.0.0",
+  "description": "Chrome/Edge extension to find available temple appointments across multiple temples and dates.",
+  "scripts": {
+    "generate-icons": "node scripts/generate-icons.js",
+    "fetch-coords": "node scripts/fetch-coordinates.js",
+    "add-utah-coords": "node scripts/add-utah-coordinates.js",
+    "build-data": "node scripts/build-temple-data.js"
+  },
+  "keywords": [
+    "chrome-extension",
+    "temple",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.2"
+  }
+}

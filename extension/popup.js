@@ -275,7 +275,8 @@ async function handleSearch() {
       timeFilters,
       gender,
       inclSpouse,
-      isInitiatory ? { male: malePatronCount, female: femalePatronCount } : patronCount
+      isInitiatory ? { male: malePatronCount, female: femalePatronCount } : patronCount,
+      ordinanceType
     );
   } catch (error) {
     console.error('Search error:', error);
@@ -341,7 +342,7 @@ function updateProgress(completed, total) {
   progressText.textContent = `${completed} / ${total} temples searched`;
 }
 
-function displayResults(results, timeFilters, gender, inclSpouse, patronCount) {
+function displayResults(results, timeFilters, gender, inclSpouse, patronCount, ordinanceType) {
   const container = document.getElementById('results-container');
   container.innerHTML = '';
 
@@ -361,14 +362,14 @@ function displayResults(results, timeFilters, gender, inclSpouse, patronCount) {
   }
 
   resultsWithAvailability.forEach(result => {
-    const card = createTempleCard(result, gender, inclSpouse, patronCount);
+    const card = createTempleCard(result, gender, inclSpouse, patronCount, ordinanceType);
     container.appendChild(card);
   });
 
   showResultsSection();
 }
 
-function createTempleCard(result, gender = 'MALE', inclSpouse = false, patronCount = 1) {
+function createTempleCard(result, gender = 'MALE', inclSpouse = false, patronCount = 1, ordinanceType = 'PROXY_ENDOWMENT') {
   const { temple, sessions } = result;
 
   const card = document.createElement('div');
@@ -403,9 +404,6 @@ function createTempleCard(result, gender = 'MALE', inclSpouse = false, patronCou
   sessions.forEach(session => {
     const sessionItem = document.createElement('div');
     sessionItem.className = 'session-item';
-    sessionItem.addEventListener('click', () => {
-      openTOSBookingPage(temple, new Date(session.time));
-    });
 
     const sessionDate = new Date(session.time);
     const dateStr = sessionDate.toLocaleDateString('en-US', {
@@ -452,6 +450,10 @@ function createTempleCard(result, gender = 'MALE', inclSpouse = false, patronCou
 
     seatsLabel.textContent = seatText;
 
+    sessionItem.addEventListener('click', () => {
+      openTOSBookingPage(temple, sessionDate, session.appointmentType, seatText, gender, inclSpouse, patronCount);
+    });
+
     sessionItem.appendChild(dateTimeLabel);
     sessionItem.appendChild(seatsLabel);
     sessionsList.appendChild(sessionItem);
@@ -462,10 +464,53 @@ function createTempleCard(result, gender = 'MALE', inclSpouse = false, patronCou
   return card;
 }
 
-function openTOSBookingPage(temple, date) {
-  const dateStr = date.toISOString().split('T')[0];
-  const url = `https://tos.churchofjesuschrist.org/schedule/${temple.tosId}?date=${dateStr}`;
-  chrome.tabs.create({ url });
+function openTOSBookingPage(temple, sessionDate, ordinanceType, sessionDetails, gender, inclSpouse, patronCount) {
+  const dateStr = sessionDate.toLocaleDateString('en-US', {
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric'
+  });
+  const timeStr = sessionDate.toLocaleTimeString('en-US', {
+    hour: 'numeric',
+    minute: '2-digit',
+    hour12: true
+  });
+
+  const ordinanceNames = {
+    'PROXY_ENDOWMENT': 'Proxy Endowment',
+    'PROXY_BAPTISM': 'Proxy Baptism',
+    'PROXY_SEALING': 'Proxy Sealing',
+    'PROXY_INITIATORY': 'Proxy Initiatory'
+  };
+
+  let patronInfo = '';
+  if (ordinanceType === 'PROXY_INITIATORY' && typeof patronCount === 'object') {
+    patronInfo = `${patronCount.male} Male, ${patronCount.female} Female`;
+  } else {
+    const count = typeof patronCount === 'object' ? patronCount.male : patronCount;
+    const total = count + (inclSpouse ? 1 : 0);
+    patronInfo = `${total} patron${total !== 1 ? 's' : ''}`;
+    if (inclSpouse) {
+      patronInfo += ' (including spouse)';
+    }
+  }
+
+  const sessionData = {
+    templeName: temple.name,
+    location: temple.location,
+    date: dateStr,
+    time: timeStr,
+    ordinance: ordinanceNames[ordinanceType] || ordinanceType,
+    seats: sessionDetails,
+    patrons: patronInfo,
+    gender: gender === 'MALE' ? 'Male' : 'Female'
+  };
+
+  chrome.storage.local.set({ selectedSession: sessionData }, () => {
+    const url = `https://tos.churchofjesuschrist.org/`;
+    chrome.tabs.create({ url });
+  });
 }
 
 function showSection(sectionId) {
